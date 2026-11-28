@@ -39,6 +39,8 @@ listing:
 
 ::: {.person-panel}
 
+<iframe class="acoustic-wave-background" src="assets/acoustic-wave.html" title="Decorative acoustic wave animation" aria-hidden="true" tabindex="-1" sandbox="allow-scripts"></iframe>
+
 ::: {.profile-photo-frame}
 ![](assets/hamed-ganji.jpg){.profile-photo fig-alt="Photo of Hamed F. Ganji"}
 :::

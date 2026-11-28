@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Acoustic wave field</title><style>html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block;width:100vw;height:100vh}</style></head><body><canvas id="wave" aria-hidden="true"></canvas><script>
+const c=document.getElementById('wave'),ctx=c.getContext('2d');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let w,h;
+function resize(){const d=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;c.width=w*d;c.height=h*d;ctx.setTransform(d,0,0,d,0,0);}
+function point(u,v,t){const envelope=(1-Math.exp(-7*u))*(.55+.45*Math.sin(2.8*u+0.3)**2);const p=.54*Math.sin(30*u-1.8*t+v*2.7)+.29*Math.sin(49*u-2.7*t-v*3.4)+.17*Math.sin(73*u-3.5*t+v*5);return [u*w+v*12*Math.sin(Math.PI*u),h*.51+v*h*.07+envelope*p*h*.29];}
+function draw(ms){const t=reduced.matches?0:ms/1000;ctx.clearRect(0,0,w,h);ctx.lineWidth=.65;for(let j=0;j<=40;j++){let v=j/20-1;ctx.strokeStyle=`rgba(0,196,230,${.13+.24*(1-Math.abs(v))})`;ctx.beginPath();for(let i=0;i<=250;i++){const [x,y]=point(i/250,v,t);i?ctx.lineTo(x,y):ctx.moveTo(x,y);}ctx.stroke();}ctx.strokeStyle='rgba(0,180,215,.18)';for(let i=0;i<=110;i++){ctx.beginPath();for(let j=0;j<=40;j++){const [x,y]=point(i/110,j/20-1,t);j?ctx.lineTo(x,y):ctx.moveTo(x,y);}ctx.stroke();}if(!reduced.matches)requestAnimationFrame(draw);}
+addEventListener('resize',()=>{resize();if(reduced.matches)draw(0);});
+reduced.addEventListener('change',()=>requestAnimationFrame(draw));
+resize();requestAnimationFrame(draw);
+</script></body></html>

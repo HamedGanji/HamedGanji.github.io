@@ -7,5 +7,6 @@ format:
 ---
 
 [Download CV als PDF](/cv.pdf){.btn .btn-primary}
+[Download aangeleverde cv-pdf](/assets/hamedFGanji_CV.pdf){.btn .btn-outline-primary download="hamedFGanji_CV.pdf"}
 
 Ga naar de [Engelstalige cv-pagina](../cv.qmd).
