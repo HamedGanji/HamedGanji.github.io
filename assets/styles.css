@@ -88,11 +88,23 @@ h2.projects-section,
   #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar ~ main.content {
     padding-right: calc(164px + 2.45rem);
   }
+  #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar:has(> #TOC) {
+    width: calc(164px + 2cm);
+  }
+  #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar:has(> #TOC) ~ main.content {
+    padding-right: calc(164px + 2.45rem + 2cm);
+  }
 }
 @media (min-width: 992px) {
   #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar { width: 215px; }
   #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar ~ main.content {
     padding-right: calc(215px + 2.45rem);
+  }
+  #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar:has(> #TOC) {
+    width: calc(215px + 2cm);
+  }
+  #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar:has(> #TOC) ~ main.content {
+    padding-right: calc(215px + 2.45rem + 2cm);
   }
 }
 @media (min-width: 801px) {

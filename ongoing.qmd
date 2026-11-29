@@ -1,6 +1,25 @@
 ---
-title: "Ongoing"
-toc: false
+title: "Ongoing projects"
+description: "In this section, my current ongoing projects has been listed and explained"
+include-in-header:
+  - text: |
+      <style>
+        #quarto-document-content figure figcaption { text-align: center; }
+      </style>
 ---
 
-Updates coming soon.
+### QuieterRail – European Research Collaboration on Rail Roughness Monitoring {.projects-section}
+
+**Motivation:** Advancing and harmonising on-board rail roughness monitoring methodologies across European railway networks to support effective maintenance strategies and railway noise reduction.
+
+**Approach:** Combine industry engagement, stakeholder interviews and technical investigations to identify operational requirements, methodological challenges and opportunities for harmonisation.
+
+**Contribution:** Lead the development of harmonised technical guidance and an open-source Python toolbox for on-board rail roughness monitoring, supporting standardisation, reproducibility, knowledge transfer and the wider adoption of measurement and analysis methodologies across European railway networks. Coordinating international research partners, technical activities and project deliverables.
+
+![A viewof the graphical user interface of the QuieterRail software.](assets/projects/QR_GUI.jpg){fig-alt="Schematic of the QuieterRail GUI" width="70%"}
+
+[Read more here](https://cordis.europa.eu/project/id/101176865)
+
+[GitHub repository](https://github.com/hamedganji/QuieterRail)
+
+I develop harmonised technical guidance for onboard acoustic rail roughness monitoring across European rail networks.
