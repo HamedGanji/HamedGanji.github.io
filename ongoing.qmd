@@ -16,7 +16,7 @@ include-in-header:
 
 **Contribution:** Lead the development of harmonised technical guidance and an open-source Python toolbox for on-board rail roughness monitoring, supporting standardisation, reproducibility, knowledge transfer and the wider adoption of measurement and analysis methodologies across European railway networks. Coordinating international research partners, technical activities and project deliverables.
 
-![A viewof the graphical user interface of the QuieterRail software.](assets/projects/QR_GUI.jpg){fig-alt="Schematic of the QuieterRail GUI" width="70%"}
+![A viewof the graphical user interface of the QuieterRail software.](assets/projects/QR_GUI.jpg){fig-alt="Schematic of the QuieterRail GUI" width="40%"}
 
 [Read more here](https://cordis.europa.eu/project/id/101176865)
 
