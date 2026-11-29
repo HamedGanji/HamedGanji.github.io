@@ -3,6 +3,11 @@ title: "Contact"
 toc: false
 ---
 
-I enjoy exchanging ideas on interdisciplinary research, scientific software, and innovative engineering. Feel free to reach out for discussions, questions, or potential opportunities.
+For direct enquiries, please email [h.faghanpourganji@tue.nl](mailto:h.faghanpourganji@tue.nl). Tell me a little about your background, the topic you have in mind, and what you hope we could work on together.
 
-[Contact me →](mailto:h.faghanpourganji@tue.nl)
+For questions about public code, use the issue tracker or discussions in the relevant repository on [GitHub](https://github.com/HamedGanji). This keeps technical answers accessible to other users.
+
+- Include a small reproducible example, the steps you tried, and the result you expected.
+- For an error report, provide the relevant software versions and error message.
+- Remove private data and credentials before sharing code or files.
+
