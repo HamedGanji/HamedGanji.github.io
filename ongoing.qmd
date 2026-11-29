@@ -21,5 +21,3 @@ include-in-header:
 [Read more here](https://cordis.europa.eu/project/id/101176865)
 
 [GitHub repository](https://github.com/hamedganji/QuieterRail)
-
-I develop harmonised technical guidance for onboard acoustic rail roughness monitoring across European rail networks.
