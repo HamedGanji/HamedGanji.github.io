@@ -6,9 +6,6 @@ include-in-header:
       <style>
         #quarto-document-content figure figcaption { text-align: center; }
       </style>
-format:
-  html:
-    theme: cosmo
 ---
 
 ### QuieterRail – European Research Collaboration on Rail Roughness Monitoring {.projects-section}

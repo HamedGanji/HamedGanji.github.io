@@ -62,9 +62,7 @@ listing:
 
 # My Work in Research and Engineering
 
-My work combines physics-based modelling and system identification to develop digital twins of acoustic and vibration systems, enabling accurate predictions and effective engineering solutions. My work spans a range of applications, as described in my [projects](projects.qmd). I also use and contribute to open-source software to bridge research and engineering practice.
-
-Alongside my research activities, I apply [systems engineering & architecture](approach.qmd#systems-engineering-and-architecture) principles and [Agile methodologies](approach.qmd#agile-methodology) to lead multidisciplinary teams and manage industrial projects. My approach emphasises effective collaboration, structured problem-solving, and delivering high-quality outcomes for clients and public stakeholders.
+My work combines physics-based modelling and system identification to develop digital twins of acoustic and oscillatory systems, enabling accurate predictions and effective engineering solutions. My work spans a range of applications, as described in my [projects](projects.qmd). I also use and contribute to open-source software to bridge research and engineering practice. I apply [systems engineering & architecture](CV.qmd) principles and [Agile methodologies](CV.qmd) to lead multidisciplinary teams and manage projects.
 :::
 
 :::
