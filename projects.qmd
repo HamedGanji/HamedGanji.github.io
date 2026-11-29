@@ -1,6 +1,11 @@
 ---
 title: "Projects"
 description: "Projects, Research, consultancy, tools and long-running work"
+include-in-header:
+  - text: |
+      <style>
+        #quarto-document-content figure figcaption { text-align: center; }
+      </style>
 format:
   html:
     theme: cosmo
@@ -46,17 +51,20 @@ I studied how a flexible panel over an acoustic cavity responds to supersonic fl
 
 [Read the plate–cavity paper](https://arc.aiaa.org/doi/abs/10.2514/1.C034309)
 
-### Linear and nonlinear analysis of brake squeal {.projects-section}
+### Modelling and Stability Analysis of Brake Squeal {.projects-section}
 
-I used a minimal disc-brake model to investigate how friction between the pad and the rotating disc affects stability. A linear analysis captured the effect of friction using a Stribeck model, and a nonlinear time-domain analysis estimated the amplitude and frequency of the disc's wobbling motion during braking.
+**Motivation:** Understand the underlying mechanisms of friction-induced instabilities in automotive braking systems and their influence on vibroacoustic behaviour.
 
-![Schematic of a brake pad against a rotating disc.](assets/projects/brake-squeal.png){fig-alt="A brake pad contacts the edge of a rotating brake disc"}
+**Approach:** Developed a reduced-order disc-brake model incorporating the Stribeck friction law, combining parametric studies, linear stability analysis and nonlinear time-domain simulations.
 
-[Read the brake dynamics paper](https://aip.scitation.org/doi/10.1063/1.4979609)
+**Outcome & Contribution:** Characterised the influence of friction and system parameters on dynamic stability and predicted the amplitude and frequency of friction-induced disc oscillations, providing insights into the mechanisms governing brake squeal.
 
-### Analytical modelling of shallow-water waves {.projects-section}
 
-### Semi-Analytical Modelling of Nonlinear Wave Propagation
+![Schematic of a brake pad against a rotating disc.](assets/projects/brake-squeal.png){fig-alt="A brake pad contacts the edge of a rotating brake disc" width="70%"}
+
+[Read more here](https://aip.scitation.org/doi/10.1063/1.4979609)
+
+### Semi-Analytical Modelling of Nonlinear Wave Propagation {.projects-section}
 
 **Motivation:** Nonlinear wave propagation problems are often mathematically challenging, motivating the exploration of efficient alternatives to conventional numerical methods.
 
@@ -64,6 +72,6 @@ I used a minimal disc-brake model to investigate how friction between the pad an
 
 **Outcome & Contribution:** Demonstrated the accuracy and rapid convergence of RDTM, highlighting its potential as an efficient computational approach for nonlinear wave modelling.
 
-![Schematic of a travelling wave in shallow water.](assets/projects/shallow-water.png){fig-alt="A surface wave moves to the right above a flat bed"}
+![Schematic of a travelling wave in shallow water.](assets/projects/shallow-water.png){fig-alt="A surface wave moves to the right above a flat bed" width="70%"}
 
-[Read the travelling-wave paper](https://www.sciencedirect.com/science/article/pii/S1110016816300680)
+[Read more here](https://www.sciencedirect.com/science/article/pii/S1110016816300680)
