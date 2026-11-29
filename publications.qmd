@@ -1,9 +1,9 @@
 ---
 title: "Publications"
-description: "Journal papers, doctoral research and conference publications"
+description: "Journal papers, doctoral dissertations and conference publications"
 ---
 
-## Doctoral research {.publication-section}
+## Doctoral dissertations {.publication-section}
 
 [**Burner Development Strategies in the Context of Thermoacoustic Instability**](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)  
 PhD thesis, Eindhoven University of Technology (2025).

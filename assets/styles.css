@@ -23,6 +23,7 @@
   --button-bg: #242839;
   --button-border: #626e94;
 }
+html { scrollbar-gutter: stable; }
 body { color: var(--ink); font-family: Inter, "Segoe UI", system-ui, sans-serif; }
 .navbar, .navbar.navbar-dark { background: var(--brand-dark) !important; }
 .navbar .nav-link, .navbar .navbar-brand { color: #fff !important; }
@@ -71,6 +72,29 @@ h2.projects-section,
 .quarto-title-block .title { font-weight:750; }
 .nav-footer { border-top:1px solid var(--line); }
 @media (max-width: 800px) { .hero { grid-template-columns:1fr; gap:1.4rem; } .person-panel { border-right:0; border-bottom:1px solid var(--line); padding:0 0 1.6rem; } .hero-copy { text-align:left; } .feature-grid { grid-template-columns:1fr; } .home-wrap { padding-top:1.2rem; } }
+#quarto-content:not(:has(.home-wrap)) > main.content { padding-inline: .85rem; }
+@media (min-width: 768px) {
+  #quarto-content:not(:has(.home-wrap)) > main.content {
+    grid-column: screen-start-inset / screen-end-inset;
+    width: min(100%, calc(50vw + 567.5px));
+    margin-inline: auto;
+  }
+  #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar {
+    grid-column: screen-start-inset / screen-end-inset;
+    justify-self: end;
+    width: 164px;
+    margin-right: calc(max(0px, (100% - (50vw + 567.5px)) / 2) + .85rem);
+  }
+  #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar ~ main.content {
+    padding-right: calc(164px + 2.45rem);
+  }
+}
+@media (min-width: 992px) {
+  #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar { width: 215px; }
+  #quarto-content:not(:has(.home-wrap)) > #quarto-margin-sidebar ~ main.content {
+    padding-right: calc(215px + 2.45rem);
+  }
+}
 @media (min-width: 801px) {
   #quarto-content.page-layout-full > main.content.column-page { grid-column: screen-start-inset / screen-end-inset; }
   /* Half the previous 1135px content width leaves half the side margin. */

@@ -22,9 +22,9 @@ website:
         href: index.qmd
       - text: Approach
         href: approach.qmd
-      - text: Project
+      - text: Projects
         href: projects.qmd
-      - text: Post
+      - text: Posts
         href: posts/index.qmd
       - text: Publications
         href: publications.qmd
