@@ -27,13 +27,19 @@ I develop harmonised technical guidance for onboard acoustic rail roughness moni
 
 I develop an open-source Python toolbox to support the implementation of onboard rail roughness monitoring.
 
-### Burner development and thermoacoustic instability {.projects-section}
+### Burner development in the context of thermoacoustic instability {.projects-section}
 
-I investigated how to improve thermoacoustic stability by combining flame groups with different acoustic responses on a single burner deck. The model represents the composite flame transfer function as a weighted sum of the individual responses. I used the Direct Conservative Stability criterion to identify stable gain and phase ranges, then assessed robustness using stability margins and Monte Carlo uncertainty analysis.
+**Motivation:** Improving the thermoacoustic stability and operational robustness of combustion systems by understanding and controlling coupled thermo-fluid-acoustic interactions.
+
+**Approach:** Combined physics-based modelling, numerical simulations and laboratory experiments to investigate burner configurations incorporating flame groups with different acoustic responses. A number of stability criteria have been developed and applied. Applied the Direct Conservative Stability criterion, stability margins and Monte Carlo uncertainty analysis to evaluate stability and robustness. Besides that, developed inverse modelling and regularised reconstruction techniques to identify acoustic system properties from multi-channel measurements.
+
+**Contribution:** Developed new methodologies for thermoacoustic stability assessment and burner optimisation, including frequency-dependent stability maps and quantitative performance indicators. Translated fundamental research findings into industrial applications, contributing to a commercially available burner developed in collaboration with Orkli. Disseminated research findings and methodologies through specialist workshops.
 
 ![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="70%"}
 
 [Read the PhD thesis](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
+
+[GitHub repository](https://github.com/hamedganji/TASA)
 
 ### Flat-spectrum filters for custom hearing protection {.projects-section}
 
