@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Projects, Research, consultancy, tools and long-running work"
+description: "Projects, Research, consultancy, and long-running works"
 include-in-header:
   - text: |
       <style>
