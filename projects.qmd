@@ -16,7 +16,7 @@ include-in-header:
 
 **Contribution:** Integrate measurement data and sensor-based modelling to assess acoustic performance, identify maintenance needs and translate technical findings into practical recommendations for engineers, asset managers and public-sector stakeholders. Contribute to a more maintainable and scalable scientific software framework for long-term rail roughness monitoring and management.
 
-![Schematic of the northern and southern parts of the HSL-Zuid (without measurement points and data).](assets/projects/mapNLHSL.png){fig-alt="Schematic of the rail roughness monitoring setup on the HSL-Zuid" width="60%"}
+![Schematic of the northern and southern parts of the HSL-Zuid (without measurement points and data).](assets/projects/mapNLHSL.png){fig-alt="Schematic of the rail roughness monitoring setup on the HSL-Zuid" width="40%"}
 
 [Read more here](https://mp.nl/en/solution/rapidly-measure-noise-roughness-and-track-defects-arrow)
 
@@ -39,7 +39,7 @@ include-in-header:
 
 **Contribution:** Developing a measurement-informed predictive modelling framework to assess vibration levels at planned building foundations, evaluate compliance with applicable [vibration criteria](https://wetten.overheid.nl/BWBR0031466/2014-03-27) and support engineering design decisions for Slokker Group.
 
-![Schematic of a the field measurement setup and numerical modeling framework for railway-induced ground-borne vibration](assets/projects/RailInducedVibration.png){fig-alt="Schematic of railway-induced ground-borne vibration" width="60%"}
+![Schematic of a the field measurement setup and numerical modeling framework for railway-induced ground-borne vibration](assets/projects/RailInducedVibration.png){fig-alt="Schematic of railway-induced ground-borne vibration" width="40%"}
 
 [Read more here](https://mp.nl/verhaal/spoortrillingen-bepalen-voor-nieuwe-gebouwen)
 
@@ -51,7 +51,7 @@ include-in-header:
 
 **Contribution:** Contributed to the development and continuous improvement of a nationwide geospatial railway infrastructure model, providing a reliable foundation for environmental noise mapping, regulatory assessment and infrastructure management decisions.
 
-![Illustrative representation of the Dutch railway network and typical annual noise monitoring assessment results..](assets/projects/VAA.png){fig-alt="Schematic of a Dutch railway network and a typical output of noise monitoring assessment" width="60%"}
+![Illustrative representation of the Dutch railway network and typical annual noise monitoring assessment results..](assets/projects/VAA.png){fig-alt="Schematic of a Dutch railway network and a typical output of noise monitoring assessment" width="40%"}
 
 [Read more here]( https://www.prorail.nl/nieuws/inzicht-in-geluid-langs-het-spoor-resultaten-2025-beschikbaar)
 
@@ -63,7 +63,7 @@ include-in-header:
 
 **Contribution:** Developed new methodologies for thermoacoustic stability assessment and burner optimisation, including frequency-dependent stability maps and quantitative performance indicators. Translated fundamental research findings into industrial applications, contributing to a commercially available burner developed in collaboration with Orkli. Disseminated research findings and methodologies through specialist workshops.
 
-![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="60%"}
+![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="40%"}
 
 [Read the PhD thesis](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
 
@@ -77,7 +77,7 @@ include-in-header:
 
 **Contribution:** Developed and iteratively refined multiple prototypes by combining numerical simulations with experimental measurements. Validated the acoustic performance using a GN Otometrics measurement setup and assessed the design against the defined functional requirements.
 
-![Schematic of the sound path through a hearing protection filter along with measurement setup.](assets/projects/hearing-protection.png){fig-alt="Incoming sound passes through an acoustic filter and ear canal toward the eardrum" width="60%"}
+![Schematic of the sound path through a hearing protection filter along with measurement setup.](assets/projects/hearing-protection.png){fig-alt="Incoming sound passes through an acoustic filter and ear canal toward the eardrum" width="40%"}
 
 [Read the PDEng thesis](https://research.utwente.nl/en/publications/development-of-a-flat-spectrum-filter-for-3d-printed-custom-made-/)
 
@@ -89,7 +89,7 @@ include-in-header:
 
 **Contribution:** Characterised the influence of turbulent excitation and external acoustic disturbances on panel stability, limit-cycle oscillations, sound transmission loss and sound radiation. Besides that, contributed to the development and implementation of Enhanced Piston Theory for aeroelastic modelling under low-supersonic flow conditions.
 
-![Schematic of a flexible panel over an acoustic cavity in supersonic flow.](assets/projects/plate-cavity.png){fig-alt="Supersonic flow travels over a flexible panel forming the top of an acoustic cavity" width="60%"}
+![Schematic of a flexible panel over an acoustic cavity in supersonic flow.](assets/projects/plate-cavity.png){fig-alt="Supersonic flow travels over a flexible panel forming the top of an acoustic cavity" width="40%"}
 
 [Read more here](https://arc.aiaa.org/doi/abs/10.2514/1.C034309)
 
@@ -104,7 +104,7 @@ include-in-header:
 **Outcome & Contribution:** Characterised the influence of friction and system parameters on dynamic stability and predicted the amplitude and frequency of friction-induced disc oscillations, providing insights into the mechanisms governing brake squeal.
 
 
-![Schematic of a brake pad against a rotating disc.](assets/projects/brake-squeal.png){fig-alt="A brake pad contacts the edge of a rotating brake disc" width="60%"}
+![Schematic of a brake pad against a rotating disc.](assets/projects/brake-squeal.png){fig-alt="A brake pad contacts the edge of a rotating brake disc" width="40%"}
 
 [Read more here](https://aip.scitation.org/doi/10.1063/1.4979609)
 
@@ -118,6 +118,6 @@ include-in-header:
 
 **Outcome & Contribution:** Demonstrated the accuracy and rapid convergence of RDTM, highlighting its potential as an efficient computational approach for nonlinear wave modelling.
 
-![Schematic of a travelling wave in shallow water.](assets/projects/shallow-water.png){fig-alt="A surface wave moves to the right above a flat bed" width="60%"}
+![Schematic of a travelling wave in shallow water.](assets/projects/shallow-water.png){fig-alt="A surface wave moves to the right above a flat bed" width="40%"}
 
 [Read more here](https://www.sciencedirect.com/science/article/pii/S1110016816300680)
