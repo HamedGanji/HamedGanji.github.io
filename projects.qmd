@@ -16,7 +16,7 @@ include-in-header:
 
 **Contribution:** Integrate measurement data and sensor-based modelling to assess acoustic performance, identify maintenance needs and translate technical findings into practical recommendations for engineers, asset managers and public-sector stakeholders. Contribute to a more maintainable and scalable scientific software framework for long-term rail roughness monitoring and management.
 
-![Schematic of the northern and southern parts of the HSL-Zuid (without measurement points and data).](assets/projects/RollingNoise.jpg){fig-alt="Schematic of the rail roughness monitoring setup on the HSL-Zuid" width="40%"}
+![Schematic of the northern and southern parts of the HSL-Zuid (without measurement points and data).](assets/projects/RollingNoise.jpg){fig-alt="Schematic of the rail roughness monitoring setup on the HSL-Zuid" width="30%"}
 
 [Read more here](https://mp.nl/en/solution/rapidly-measure-noise-roughness-and-track-defects-arrow)
 
