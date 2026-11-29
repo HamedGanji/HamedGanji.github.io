@@ -42,7 +42,7 @@ listing:
 <iframe class="acoustic-wave-background" src="assets/acoustic-wave.html" title="Decorative acoustic wave animation" aria-hidden="true" tabindex="-1" sandbox="allow-scripts"></iframe>
 
 ::: {.profile-photo-frame}
-![](assets/hamed-ganji.jpg){.profile-photo fig-alt="Photo of Hamed F. Ganji"}
+![](assets/hamed-ganji-306c1953b349.jpg){.profile-photo fig-alt="Photo of Hamed F. Ganji"}
 :::
 
 ### Hamed F. Ganji
