@@ -2,7 +2,8 @@
 title: ""
 description: "Research and engineering in acoustics, waves, vibration, and scientific computing."
 image: assets/hamed-ganji-social-306c1953b349.jpg
-open-graph: false
+open-graph:
+  title: "Hamed F. Ganji"
 twitter-card:
   title: "Hamed F. Ganji"
   card-style: summary
@@ -11,14 +12,6 @@ include-in-header:
       <link rel="canonical" href="https://hamedganji.github.io/">
       <meta property="og:url" content="https://hamedganji.github.io/">
       <meta property="og:type" content="website">
-      <meta property="og:title" content="Hamed F. Ganji">
-      <meta property="og:description" content="Research and engineering in acoustics, waves, vibration, and scientific computing.">
-      <meta property="og:image" content="https://hamedganji.github.io/assets/hamed-ganji-social-306c1953b349.jpg">
-      <meta property="og:image:type" content="image/jpeg">
-      <meta property="og:image:width" content="1200">
-      <meta property="og:image:height" content="1200">
-      <meta property="og:image:alt" content="Portrait of Hamed F. Ganji">
-      <meta property="og:site_name" content="Hamed F. Ganji">
       <script>
         const homepageUrl = new URL(window.location.href);
         if (homepageUrl.searchParams.get("preview") !== "1") {
