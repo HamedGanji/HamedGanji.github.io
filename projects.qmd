@@ -56,7 +56,13 @@ I used a minimal disc-brake model to investigate how friction between the pad an
 
 ### Analytical modelling of shallow-water waves {.projects-section}
 
-In this team project, I studied travelling waves in the Jaulent–Miodek and coupled Whitham–Broer–Kaup equations. I applied the Differential Transformation Method (DTM) and Reduced Differential Transformation Method (RDTM) to obtain analytical solutions.
+### Semi-Analytical Modelling of Nonlinear Wave Propagation
+
+**Motivation:** Nonlinear wave propagation problems are often mathematically challenging, motivating the exploration of efficient alternatives to conventional numerical methods.
+
+**Approach:** Investigated the Reduced Differential Transformation Method (RDTM) and two dimensional Differential Transformation Method (DTM) as semi-analytical techniques for solving nonlinear partial differential equations relevant to acoustics.
+
+**Outcome & Contribution:** Demonstrated the accuracy and rapid convergence of RDTM, highlighting its potential as an efficient computational approach for nonlinear wave modelling.
 
 ![Schematic of a travelling wave in shallow water.](assets/projects/shallow-water.png){fig-alt="A surface wave moves to the right above a flat bed"}
 
