@@ -1,6 +1,7 @@
 ---
 title: ""
 description: "Research and engineering in acoustics, waves, vibration, and scientific computing."
+image: assets/hamed-ganji-social-306c1953b349.jpg
 open-graph:
   title: "Hamed F. Ganji"
 twitter-card:
