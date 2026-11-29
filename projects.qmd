@@ -31,7 +31,7 @@ I develop an open-source Python toolbox to support the implementation of onboard
 
 I investigated how to improve thermoacoustic stability by combining flame groups with different acoustic responses on a single burner deck. The model represents the composite flame transfer function as a weighted sum of the individual responses. I used the Direct Conservative Stability criterion to identify stable gain and phase ranges, then assessed robustness using stability margins and Monte Carlo uncertainty analysis.
 
-![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck"}
+![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="70%"}
 
 [Read the PhD thesis](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
 
@@ -39,17 +39,22 @@ I investigated how to improve thermoacoustic stability by combining flame groups
 
 I designed and tested a passive acoustic filter for 3D-printed custom earplugs, aiming for more even attenuation across frequencies. I modelled the filter, earplug, ear canal and eardrum in COMSOL Multiphysics, then used acoustic foam to counteract a resonance introduced by the flexible tube. I built multiple prototypes and validated their performance with a GN Otometrics measurement setup.
 
-![Schematic of the sound path through a hearing protection filter.](assets/projects/hearing-protection.png){fig-alt="Incoming sound passes through an acoustic filter and ear canal toward the eardrum"}
+![Schematic of the sound path through a hearing protection filter.](assets/projects/hearing-protection.png){fig-alt="Incoming sound passes through an acoustic filter and ear canal toward the eardrum" width="70%"}
 
 [Read the PDEng thesis](https://research.utwente.nl/en/publications/development-of-a-flat-spectrum-filter-for-3d-printed-custom-made-/)
 
-### Aero-vibroacoustics of a plate–cavity system {.projects-section}
+### Aero-Vibroacoustics and Aeroelastic Instabilities {.projects-section}
 
-I studied how a flexible panel over an acoustic cavity responds to supersonic flow before and after flutter. I coupled a nonlinear panel model based on von Kármán plate theory to a modal model of the cavity. Time-domain simulations examined how turbulent boundary-layer excitation and external noise affect panel stability, limit-cycle oscillations and sound transmission loss. A related study investigated higher-order piston theory for panel flutter at low supersonic speeds.
+**Motivation:** Understanding coupled acoustic–fluid–structure interactions in flow-excited cavities, particularly aeroelastic stability, flutter, structural buckling and sound transmission under supersonic flow conditions.
 
-![Schematic of a flexible panel over an acoustic cavity in supersonic flow.](assets/projects/plate-cavity.png){fig-alt="Supersonic flow travels over a flexible panel forming the top of an acoustic cavity"}
+**Approach:** Developed a coupled nonlinear structural–acoustic model based on von Kármán plate theory and acoustic modal analysis. A stochastic turbulent boundary-layer model derived from NASA experimental data was incorporated into time-domain simulations to investigate pre- and post-flutter behaviour.
 
-[Read the plate–cavity paper](https://arc.aiaa.org/doi/abs/10.2514/1.C034309)
+**Contribution:** Characterised the influence of turbulent excitation and external acoustic disturbances on panel stability, limit-cycle oscillations, sound transmission loss and sound radiation. Besides that, contributed to the development and implementation of Enhanced Piston Theory for aeroelastic modelling under low-supersonic flow conditions.
+
+![Schematic of a flexible panel over an acoustic cavity in supersonic flow.](assets/projects/plate-cavity.png){fig-alt="Supersonic flow travels over a flexible panel forming the top of an acoustic cavity" width="70%"}
+
+[Read more here](https://arc.aiaa.org/doi/abs/10.2514/1.C034309)
+[GitHub repository](https://github.com/hamedganji/Plate-Cavity-AeroVibroAcoustics)
 
 ### Modelling and Stability Analysis of Brake Squeal {.projects-section}
 
@@ -63,6 +68,7 @@ I studied how a flexible panel over an acoustic cavity responds to supersonic fl
 ![Schematic of a brake pad against a rotating disc.](assets/projects/brake-squeal.png){fig-alt="A brake pad contacts the edge of a rotating brake disc" width="70%"}
 
 [Read more here](https://aip.scitation.org/doi/10.1063/1.4979609)
+[GitHub repository](https://github.com/hamedganji/brake-squeal)
 
 ### Semi-Analytical Modelling of Nonlinear Wave Propagation {.projects-section}
 
