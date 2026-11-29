@@ -19,13 +19,78 @@ I contribute to Work Package 3 of [QuieterRail](https://cordis.europa.eu/project
 
 I coordinate a European industry survey and interviews to understand the needs of stakeholders who measure and manage rail roughness.
 
+### QuieterRail – European Research Collaboration on Rail Roughness Monitoring
+
+**Motivation:** Advancing and harmonising on-board rail roughness monitoring methodologies across European railway networks to support effective maintenance strategies and railway noise reduction.
+
+**Approach:** Lead two research tasks within Work Package 3, coordinating international research partners, technical activities and project deliverables. Combine industry engagement, stakeholder interviews and technical investigations to identify operational requirements, methodological challenges and opportunities for harmonisation.
+
+**Contribution:** Lead the development of harmonised technical guidance and an open-source Python toolbox for on-board rail roughness monitoring, supporting standardisation, reproducibility, knowledge transfer and the wider adoption of measurement and analysis methodologies across European railway networks.
+
+![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="70%"}
+
+[Read the PhD thesis](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
+
+[GitHub repository](https://github.com/hamedganji/TASA)
 ### Monitoring guidance {#quieterrail-monitoring-guidance}
 
 I develop harmonised technical guidance for onboard acoustic rail roughness monitoring across European rail networks.
+### Rail Roughness Monitoring and Digital Twin Development – HSL-Zuid
 
-### Python toolbox {#quieterrail-python-toolbox}
+**Motivation:** Mitigating railway rolling noise and environmental noise exposure through systematic rail roughness monitoring, predictive acoustic modelling and evidence-based maintenance strategies.
 
-I develop an open-source Python toolbox to support the implementation of onboard rail roughness monitoring.
+**Approach:** Lead semiannual rail roughness measurement campaigns across the Dutch high-speed railway network for Infraspeed B.V. Combine field measurements, system identification and inverse modelling with the development of digital twin models to simulate wheel–rail interactions and rolling noise. Co-led the migration of the acoustic analysis framework from MATLAB to Python.
+
+**Contribution:** Integrate measurement data and physics-based modelling to assess acoustic performance, identify maintenance needs and translate technical findings into practical recommendations for engineers, asset managers and public-sector stakeholders. Contribute to a more maintainable and scalable scientific software framework for long-term rail roughness monitoring and management.
+
+![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="70%"}
+
+[Read the PhD thesis](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
+
+[GitHub repository](https://github.com/hamedganji/TASA)
+
+### Nationwide Rail Roughness Monitoring and Management Strategy
+
+**Motivation:** Supporting ProRail in establishing a nationwide strategy for rail roughness monitoring and management to mitigate railway noise, optimise maintenance interventions and support long-term asset management.
+
+**Approach:** Led a collaborative project to develop a comprehensive technical knowledge document integrating policy, asset management, project management, acoustic and environmental perspectives. Combined scientific evidence, operational experience, international best practices and stakeholder requirements to establish a systematic approach to rail roughness management.
+
+**Contribution:** Translated scientific and technical knowledge into practical recommendations for rail roughness monitoring, acoustic performance assessment, maintenance planning and acoustic rail grinding. Established a technical knowledge base to support evidence-based policy development, informed decision-making and sustainable railway asset management.
+
+![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="70%"}
+
+[Read the PhD thesis](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
+
+[GitHub repository](https://github.com/hamedganji/TASA)
+
+### Railway-Induced Ground-Borne Vibration Modelling
+
+**Motivation:** Assessing the impact of railway-induced ground-borne vibration on planned buildings to support compliance with vibration criteria and informed structural design decisions.
+
+**Approach:** Developing site-specific finite element models integrating geotechnical soil profiles and railway infrastructure using the open-source STEM-Vibration software, developed by Deltares within ProRail’s IBS programme. Combining field measurements, inverse modelling and numerical simulations to characterise train-induced dynamic loads and predict vibration propagation through the ground.
+
+**Contribution:** Developing a measurement-informed predictive modelling framework to assess vibration levels at planned building foundations, evaluate compliance with applicable vibration criteria and support engineering design decisions for Slokker Group.
+
+![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="70%"}
+
+[Read the PhD thesis](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
+
+[GitHub repository](https://github.com/hamedganji/TASA)
+
+### Burner development in the context of thermoacoustic instability {.projects-section}
+### Nationwide Railway Noise Monitoring and Infrastructure Modelling
+
+**Motivation:** Supporting nationwide environmental noise assessment, regulatory compliance and evidence-based railway infrastructure management through an accurate and continuously updated railway infrastructure model.
+
+**Approach:** Responsible for activities within Work Package 1 of the annual railway-noise monitoring programme for ProRail and the Ministry of Infrastructure and Water Management (IenW). Utilised an in-house ArcGIS Pro plugin to integrate track-level railway traffic data, infrastructure modifications, new construction projects and noise mitigation measures, including rail dampers and noise barriers.
+
+**Contribution:** Contributed to the development and continuous improvement of a nationwide geospatial railway infrastructure model, providing a reliable foundation for environmental noise mapping, regulatory assessment and infrastructure management decisions.
+
+![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="70%"}
+
+[Read the PhD thesis](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
+
+[GitHub repository](https://github.com/hamedganji/TASA)
 
 ### Burner development in the context of thermoacoustic instability {.projects-section}
 
