@@ -47,15 +47,13 @@ include-in-header:
 
 **Motivation:** Supporting nationwide environmental noise assessment, regulatory compliance and evidence-based railway infrastructure management through an accurate and continuously updated railway infrastructure model.
 
-**Approach:** Responsible for activities within Work Package 1 of the annual railway-noise monitoring programme for ProRail and the Ministry of Infrastructure and Water Management (IenW). Utilised an in-house ArcGIS Pro plugin to integrate track-level railway traffic data, infrastructure modifications, new construction projects and noise mitigation measures, including rail dampers and noise barriers.
-
-Virtual Acoustic Advisor, a VAA tool developed to support the assessment and management of railway noise, integrates the geospatial railway infrastructure model with noise prediction algorithms to provide accurate and up-to-date noise impact evaluations.
+**Approach:** Responsible for activities within Work Package 1 of the annual railway-noise monitoring programme for ProRail and the Ministry of Infrastructure and Water Management (IenW). Utilised an in-house ArcGIS Pro plugin called [Virtual Acoustic Advisor (VAA)](https://mp.nl/verhaal/softwareontwikkeling-op-het-spoor-van-geluidregister-2) to integrate geospatial railway infrastructure model with track-level railway traffic data, infrastructure modifications, new construction projects and noise mitigation measures, including rail dampers and noise barriers.
 
 **Contribution:** Contributed to the development and continuous improvement of a nationwide geospatial railway infrastructure model, providing a reliable foundation for environmental noise mapping, regulatory assessment and infrastructure management decisions.
 
-![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="60%"}
+![Illustrative representation of the Dutch railway network and typical annual noise monitoring assessment results..](assets/projects/VAA.png.png){fig-alt="Schematic of a Dutch railway network and a typical output of noise monitoring assessment" width="60%"}
 
-[Read the PhD thesis](https://mp.nl/verhaal/softwareontwikkeling-op-het-spoor-van-geluidregister-2)
+[Read more here]( https://www.prorail.nl/nieuws/inzicht-in-geluid-langs-het-spoor-resultaten-2025-beschikbaar)
 
 ### Burner development in the context of thermoacoustic instability {.projects-section}
 
