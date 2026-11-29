@@ -19,6 +19,13 @@ include-in-header:
       <meta property="og:image:height" content="1200">
       <meta property="og:image:alt" content="Portrait of Hamed F. Ganji">
       <meta property="og:site_name" content="Hamed F. Ganji">
+      <script>
+        const homepageUrl = new URL(window.location.href);
+        if (homepageUrl.searchParams.get("preview") !== "1") {
+          homepageUrl.searchParams.set("preview", "1");
+          window.history.replaceState(window.history.state, "", homepageUrl);
+        }
+      </script>
 title-block-banner: false
 page-layout: full
 toc: false
