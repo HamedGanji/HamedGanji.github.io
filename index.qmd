@@ -67,40 +67,6 @@ My work combines physics-based modelling and system identification to develop di
 
 :::
 
-::: {.home-section}
-
-## Active projects
-
-::: {.feature-grid}
-
-::: {.feature-tile}
-### QuieterRail stakeholder research
-
-A European industry survey and interviews inform the requirements for onboard rail roughness monitoring.
-
-[Stakeholder research](projects.qmd#quieterrail-stakeholder-research)
-:::
-
-::: {.feature-tile}
-### Onboard rail roughness monitoring
-
-Technical guidance for measuring rail roughness acoustically from trains across European networks.
-
-[Monitoring guidance](projects.qmd#quieterrail-monitoring-guidance)
-:::
-
-::: {.feature-tile}
-### Rail roughness Python toolbox
-
-Open-source software to support implementation of onboard rail roughness monitoring.
-
-[Python toolbox](projects.qmd#quieterrail-python-toolbox)
-:::
-
-:::
-
-:::
-
 ::: {.home-section .spotlight-section}
 
 ## Spotlight

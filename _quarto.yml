@@ -25,7 +25,7 @@ website:
       - text: Ongoing
         href: ongoing.qmd
       - text: Software
-        href: approach.qmd
+        href: software.qmd
       - text: Posts
         href: posts/index.qmd
       - text: Publications
@@ -64,6 +64,89 @@ format:
     link-external-newwindow: true
     smooth-scroll: true
     fig-align: center
+    include-in-header:
+      - text: |
+          <script>
+            document.addEventListener("DOMContentLoaded", () => {
+              if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+              let canvas = document.querySelector(".monopole-wave-canvas");
+              if (!canvas) {
+                canvas = document.createElement("canvas");
+                canvas.className = "monopole-wave-canvas";
+                canvas.setAttribute("aria-hidden", "true");
+                document.body.appendChild(canvas);
+              }
+
+              const context = canvas.getContext("2d");
+              const pulses = [];
+              let animationFrame = 0;
+
+              function resizeCanvas() {
+                const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+                canvas.width = Math.round(window.innerWidth * pixelRatio);
+                canvas.height = Math.round(window.innerHeight * pixelRatio);
+                context.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+              }
+
+              function draw(timestamp) {
+                context.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+                for (let index = pulses.length - 1; index >= 0; index -= 1) {
+                  const pulse = pulses[index];
+                  const progress = (timestamp - pulse.startedAt) / 1800;
+
+                  if (progress >= 1) {
+                    pulses.splice(index, 1);
+                    continue;
+                  }
+
+                  const eased = 1 - Math.pow(1 - progress, 3);
+                  const radius = 8 + eased * Math.min(window.innerWidth, window.innerHeight) * 0.24;
+                  const fade = Math.pow(1 - progress, 1.5);
+                  const gradient = context.createRadialGradient(
+                    pulse.x, pulse.y, Math.max(1, radius * 0.78),
+                    pulse.x, pulse.y, radius
+                  );
+                  gradient.addColorStop(0, `rgba(62, 153, 194, ${0.0 * fade})`);
+                  gradient.addColorStop(0.76, `rgba(62, 153, 194, ${0.10 * fade})`);
+                  gradient.addColorStop(0.92, `rgba(62, 153, 194, ${0.22 * fade})`);
+                  gradient.addColorStop(1, `rgba(62, 153, 194, ${0.0 * fade})`);
+
+                  context.beginPath();
+                  context.arc(pulse.x, pulse.y, radius, 0, Math.PI * 2);
+                  context.fillStyle = gradient;
+                  context.fill();
+                  context.strokeStyle = `rgba(62, 153, 194, ${0.14 * fade})`;
+                  context.lineWidth = 1;
+                  context.stroke();
+                }
+
+                animationFrame = pulses.length
+                  ? requestAnimationFrame(draw)
+                  : 0;
+              }
+
+              window.addEventListener("resize", resizeCanvas);
+              resizeCanvas();
+
+              document.addEventListener("pointerdown", (event) => {
+                if (event.button !== 0) return;
+                if (event.target.closest(
+                  "a, button, input, textarea, select, nav, .navbar, table, iframe, " +
+                  "h1, h2, h3, h4, p, li, code, blockquote, figure, img"
+                )) return;
+
+                pulses.push({
+                  x: event.clientX,
+                  y: event.clientY,
+                  startedAt: performance.now()
+                });
+
+                if (!animationFrame) animationFrame = requestAnimationFrame(draw);
+              });
+            });
+          </script>
 
 execute:
   freeze: auto

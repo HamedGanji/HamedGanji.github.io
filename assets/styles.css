@@ -65,10 +65,114 @@ h2.projects-section,
 .home-section.latest-posts-section { border-top: 0; padding-top: 0; }
 .latest-posts-section .quarto-listing-table > tbody > tr:last-child > td { border-bottom: 0; }
 .home-section h2 { margin-bottom: 1rem; }
+.monopole-wave-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
 .feature-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
 .feature-tile { background:var(--soft); border:1px solid var(--line); border-radius:.65rem; padding:1.2rem 1.25rem; }
 .feature-tile h3 { font-size:1.12rem; margin:.1rem 0 .65rem; }
 .feature-tile p { font-size:.93rem; line-height:1.65; }
+.active-project-grid {
+  perspective: 1200px;
+  gap: 1.25rem;
+}
+.active-project-grid .feature-tile {
+  --rx: 0deg;
+  --ry: 0deg;
+  position: relative;
+  isolation: isolate;
+  min-height: 190px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--brand) 18%, var(--line));
+  border-radius: .85rem;
+  background:
+    linear-gradient(145deg, color-mix(in srgb, var(--button-bg) 88%, var(--brand) 12%), var(--soft));
+  box-shadow:
+    0 14px 28px rgba(32, 38, 75, .10),
+    0 4px 8px rgba(32, 38, 75, .06),
+    inset 0 1px 0 rgba(255, 255, 255, .55);
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx)) rotateY(var(--ry)) translateZ(0);
+  transition: transform .18s ease-out, box-shadow .18s ease-out, border-color .18s ease-out;
+  will-change: transform;
+}
+.active-project-grid .feature-tile::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 180px;
+  height: 180px;
+  right: -95px;
+  top: -110px;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--brand) 24%, transparent), transparent 68%);
+  transform: translateZ(-12px);
+  transition: transform .18s ease-out;
+}
+.active-project-grid .feature-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  background: radial-gradient(circle at var(--shine-x, 50%) var(--shine-y, 50%), rgba(255,255,255,.24), transparent 38%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .18s ease-out;
+}
+.active-project-grid .feature-tile:hover,
+.active-project-grid .feature-tile:focus-within {
+  border-color: color-mix(in srgb, var(--brand) 38%, var(--line));
+  box-shadow:
+    0 24px 38px rgba(32, 38, 75, .16),
+    0 8px 14px rgba(32, 38, 75, .09),
+    inset 0 1px 0 rgba(255, 255, 255, .65);
+}
+.active-project-grid .feature-tile:hover::after,
+.active-project-grid .feature-tile:focus-within::after { opacity: 1; }
+.active-project-grid .feature-tile h3,
+.active-project-grid .feature-tile p,
+.active-project-grid .feature-tile a {
+  position: relative;
+  z-index: 3;
+  transform: translateZ(18px);
+}
+.active-project-grid .feature-tile h3 {
+  margin-top: .15rem;
+  font-size: 1.16rem;
+  line-height: 1.25;
+}
+.active-project-grid .feature-tile p {
+  margin-bottom: .75rem;
+  line-height: 1.58;
+  transform: translateZ(12px);
+}
+.active-project-grid .feature-tile a {
+  display: inline-block;
+  font-weight: 700;
+  text-decoration: none;
+  transform: translateZ(24px);
+}
+.active-project-grid .feature-tile a::after { content: " \2192"; }
+.active-project-grid .feature-tile a:hover { text-decoration: underline; }
+.quarto-dark .active-project-grid .feature-tile {
+  box-shadow:
+    0 16px 30px rgba(0, 0, 0, .26),
+    0 5px 10px rgba(0, 0, 0, .18),
+    inset 0 1px 0 rgba(255, 255, 255, .08);
+}
+@media (prefers-reduced-motion: reduce) {
+  .active-project-grid .feature-tile,
+  .active-project-grid .feature-tile::before,
+  .active-project-grid .feature-tile::after {
+    transition: none;
+  }
+}
 .quarto-title-block .title { font-weight:750; }
 .nav-footer { border-top:1px solid var(--line); }
 @media (max-width: 800px) { .hero { grid-template-columns:1fr; gap:1.4rem; } .person-panel { border-right:0; border-bottom:1px solid var(--line); padding:0 0 1.6rem; } .hero-copy { text-align:left; } .feature-grid { grid-template-columns:1fr; } .home-wrap { padding-top:1.2rem; } }
