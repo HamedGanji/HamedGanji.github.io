@@ -71,11 +71,9 @@ My work combines physics-based modelling and system identification to develop di
 
 ## Spotlight
 
-**QuieterRail (ongoing):** I contribute to Work Package 3 of the [QuieterRail project](https://cordis.europa.eu/project/id/101176865), a Horizon Europe project under the Europe's Rail programme, a collaboration of sixteen industrial and academic partners. My work focuses on developing technical guidelines and open-source software for onboard acoustic monitoring of rail roughness, supporting more effective rail grinding.
-
 **Hoogendoorn Award (2025):** I am happy to share that my PhD thesis received the [2025 KIVI Hoogendoorn Fluid Mechanics Award](https://www.tudelft.nl/2026/jm-burgerscentrum/kivi-hoogendoorn-fluid-mechanics-award-2025), given for the best PhD thesis defended in the 2024–2025 academic year. I am grateful for this recognition and thank everyone who supported me along the way.
 
-**Farid Award (2022):** I was honoured to receive the Farid Award, established in memory of Dr. Farid Hosseinizadeh, an assistant professor at Babol Noshirvani University of Technology who passed away far too young. The award recognises promising early-career researchers. It is especially meaningful to me because it was granted by my hometown university.
+**Farid Award (2022):** I am honoured to receive the Farid Award, established in memory of Dr. Farid Hosseinizadeh, an assistant professor at Babol Noshirvani University of Technology who passed away far too young. The award recognises promising early-career researchers. It is especially meaningful to me because it was granted by my hometown university.
 
 
 :::

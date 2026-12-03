@@ -21,3 +21,5 @@ include-in-header:
 [Read more here](https://cordis.europa.eu/project/id/101176865)
 
 [GitHub repository](https://github.com/hamedganji/QuieterRail)
+
+**QuieterRail (ongoing):** I contribute to Work Package 3 of the [QuieterRail project](https://cordis.europa.eu/project/id/101176865), a Horizon Europe project under the Europe's Rail programme, a collaboration of sixteen industrial and academic partners. My work focuses on developing technical guidelines and open-source software for onboard acoustic monitoring of rail roughness, supporting more effective rail grinding.
