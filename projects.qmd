@@ -63,7 +63,7 @@ include-in-header:
 
 **Contribution:** Developed new methodologies for thermoacoustic stability assessment and burner optimisation, including frequency-dependent stability maps and quantitative performance indicators. Translated fundamental research findings into industrial applications, contributing to a commercially available burner developed in collaboration with Orkli. Disseminated research findings and methodologies through specialist workshops.
 
-![Schematic of a composite burner deck with two flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="40%"}
+![Schematic of a composite burner deck with multiple flame groups.](assets/projects/burner.png){fig-alt="Two groups of differently sized flames on a common burner deck" width="40%"}
 
 [Read the PhD thesis](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
 

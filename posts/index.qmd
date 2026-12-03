@@ -5,7 +5,43 @@ listing:
   contents: "*/index.qmd"
   type: default
   sort: "date desc"
-  categories: true
+  categories: false
   feed: true
+include-in-header:
+  - text: |
+      <script>
+        document.addEventListener("DOMContentLoaded", () => {
+          const sidebar = document.getElementById("quarto-margin-sidebar");
+          sidebar.classList.remove("zindex-bottom");
+          const navigation = document.createElement("nav");
+          navigation.id = "TOC";
+          navigation.className = "toc-active";
+          navigation.setAttribute("role", "doc-toc");
+          navigation.setAttribute("aria-labelledby", "toc-title");
+
+          const heading = document.createElement("h2");
+          heading.id = "toc-title";
+          heading.textContent = "On this page";
+          navigation.appendChild(heading);
+
+          const list = document.createElement("ul");
+          document.querySelectorAll(".quarto-listing .quarto-post").forEach((post) => {
+            const title = post.querySelector(".listing-title a");
+            post.id = "post-" + new URL(title.href).pathname.replace(/[^a-zA-Z0-9_-]+/g, "-");
+
+            const item = document.createElement("li");
+            const link = document.createElement("a");
+            link.href = "#" + post.id;
+            link.id = "toc-" + post.id;
+            link.className = "nav-link";
+            link.setAttribute("data-scroll-target", "#" + post.id);
+            link.textContent = title.textContent.trim();
+            item.appendChild(link);
+            list.appendChild(item);
+          });
+          navigation.appendChild(list);
+          sidebar.appendChild(navigation);
+        });
+      </script>
 ---
 
