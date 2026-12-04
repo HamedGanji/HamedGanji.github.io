@@ -1,0 +1,38 @@
+---
+title: "Spotlight"
+description: "Selected awards and recognition."
+page-layout: full
+toc: false
+---
+
+::: {.spotlight-grid}
+
+::: {.spotlight-card}
+
+<img src="assets/spotlight/Kivi_award.jpg" alt="Hoogendoorn Fluid Mechanics Award display and certificate bearing Hamed F. Ganji's name" class="spotlight-card-image" loading="lazy" decoding="async">
+
+::: {.spotlight-card-content}
+
+### Hoogendoorn Award (2025)
+
+I am happy to share that my PhD thesis received the [2025 KIVI Hoogendoorn Fluid Mechanics Award](https://www.tudelft.nl/2026/jm-burgerscentrum/kivi-hoogendoorn-fluid-mechanics-award-2025), given for the best PhD thesis defended in the 2024–2025 academic year. I am grateful for this recognition and thank everyone who supported me along the way.
+
+:::
+
+:::
+
+::: {.spotlight-card}
+
+<img src="assets/spotlight/Farid_award.jpg" alt="Farid Award commemorative medal and certificate" class="spotlight-card-image" loading="lazy" decoding="async">
+
+::: {.spotlight-card-content}
+
+### Farid Award (2022)
+
+I am honoured to receive the Farid Award from my homeland. Established in memory of Dr. Farid Hosseinizadeh, an assistant professor at Babol University who passed away far too young, the award recognises promising early-career researchers.
+
+:::
+
+:::
+
+:::

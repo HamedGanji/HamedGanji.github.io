@@ -1,0 +1,14 @@
+---
+title: "Werkwijze"
+description: "Mijn werkwijze voor systeemtechniek, architectuur en Agile-methoden."
+aliases:
+  - /nl/research.html
+---
+
+## Systeemtechniek en architectuur {#systems-engineering-and-architecture}
+
+Ik gebruik principes uit systeemtechniek en architectuur om behoeften van belanghebbenden te verbinden met technische keuzes. Daarbij bekijk ik het systeem als geheel, inclusief de onderdelen en hun onderlinge interfaces. Modellering en validatie helpen om doeltreffende technische oplossingen te ontwikkelen.
+
+## Agile-methoden {#agile-methodology}
+
+Ik pas Agile-werkwijzen toe om samenwerking in multidisciplinaire teams te ondersteunen en in te spelen op veranderende projectbehoeften. Door iteratief te werken, de voortgang te bespreken en feedback te verwerken, streef ik naar kwalitatief hoogwaardig resultaat voor opdrachtgevers en publieke belanghebbenden.

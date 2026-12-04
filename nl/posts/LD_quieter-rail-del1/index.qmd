@@ -1,0 +1,9 @@
+---
+title: "Deliverable 3.1 van QuieterRail"
+date: 2026-08-04
+lang: nl
+---
+
+Het eerste openbare resultaat van werkpakket 3 van het door de EU gefinancierde QuieterRail-project is beschikbaar. Het rapport bespreekt bestaande technologieën voor het meten van spoorruwheid aan boord van treinen, hun prestaties, uitdagingen en mogelijke verdere ontwikkelingen. Bij M+P ontwikkelen we daarnaast de open-source Acoustic Rail Roughness Toolbox en een technische richtlijn voor geharmoniseerde meting en beoordeling van spoorruwheid.
+
+Lees het [LinkedIn-bericht](https://lnkd.in/p/euf6GtXT) voor de downloadlink van het rapport.

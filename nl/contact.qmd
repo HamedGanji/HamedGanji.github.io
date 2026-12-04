@@ -1,13 +1,13 @@
 ---
 title: "Contact"
-lang: nl
+description: "Neem contact op over onderzoek, technische vragen of professionele samenwerking."
 toc: false
 ---
 
-Voor samenwerking op het gebied van onderzoek, technische discussies of professionele vragen kunt u contact met mij opnemen via een van de onderstaande mogelijkheden.
+Voor vragen of samenwerking kunt u mij rechtstreeks e-mailen via [h.faghanpourganji@tue.nl](mailto:h.faghanpourganji@tue.nl). Vertel kort iets over uw achtergrond, het onderwerp en wat u samen zou willen onderzoeken of ontwikkelen.
 
-- **GitHub:** [Bekijk mijn profiel](https://github.com/HamedGanji)
-- **LinkedIn:** [Bekijk mijn LinkedIn-profiel](https://www.linkedin.com/in/hamed-f-ganji-684522166/)
-- **E-mail:** Voeg hier uw openbare e-mailadres toe.
+Voor vragen over openbare code kunt u een issue openen of een discussie starten in de betreffende repository op [GitHub](https://github.com/HamedGanji). Zo blijven technische antwoorden ook voor andere gebruikers beschikbaar.
 
-Ik ben gevestigd in Nederland.
+- Voeg een klein, reproduceerbaar voorbeeld toe, beschrijf welke stappen u hebt geprobeerd en vermeld het verwachte resultaat.
+- Vermeld bij een foutmelding de relevante softwareversies en de fouttekst.
+- Verwijder privégegevens en inloggegevens voordat u code of bestanden deelt.

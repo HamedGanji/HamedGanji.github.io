@@ -20,20 +20,40 @@ website:
     left:
       - text: Home
         href: index.qmd
+      - text: Start
+        href: nl/index.qmd
       - text: Projects
         href: projects.qmd
+      - text: Projecten
+        href: nl/projects.qmd
       - text: Ongoing
         href: ongoing.qmd
+      - text: Lopende projecten
+        href: nl/ongoing.qmd
       - text: Software
         href: software.qmd
+      - text: Software
+        href: nl/software.qmd
       - text: Posts
         href: posts/index.qmd
+      - text: Berichten
+        href: nl/posts/index.qmd
       - text: Publications
         href: publications.qmd
+      - text: Publicaties
+        href: nl/publications.qmd
+      - text: Spotlight
+        href: spotlight.qmd
+      - text: Uitgelicht
+        href: nl/spotlight.qmd
       - text: CV
         href: cv.qmd
+      - text: CV
+        href: nl/cv.qmd
       - text: Contact
         href: contact.qmd
+      - text: Contact
+        href: nl/contact.qmd
 
     right:
       - text: "EN / NL"
@@ -48,7 +68,8 @@ website:
 
   page-footer:
     left: "© 2026 Hamed F. Ganji"
-    right: "Built with [Quarto](https://quarto.org) · [GitHub](https://github.com/HamedGanji)"
+    right: >-
+      <span class="footer-en">Built with <a href="https://quarto.org">Quarto</a> · <a href="https://github.com/HamedGanji">GitHub</a></span><span class="footer-nl">Gebouwd met <a href="https://quarto.org">Quarto</a> · <a href="https://github.com/HamedGanji">GitHub</a></span>
   search: true
   back-to-top-navigation: true
 

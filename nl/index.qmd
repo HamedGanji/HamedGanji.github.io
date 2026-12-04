@@ -1,26 +1,64 @@
-
 ---
 title: "Hamed F. Ganji"
+description: "Onderzoek en engineering in akoestiek, golven, trillingen en wetenschappelijke software."
+image: ../assets/hamed-ganji-social-306c1953b349.jpg
 lang: nl
-title-block-style: none
+open-graph:
+  title: "Hamed F. Ganji"
+twitter-card:
+  title: "Hamed F. Ganji"
+  card-style: summary
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://hamedganji.github.io/nl/">
+      <meta property="og:url" content="https://hamedganji.github.io/nl/">
+      <meta property="og:type" content="website">
+      <style>
+        #title-block-header { display: none; }
+      </style>
+      <script>
+        const homepageUrl = new URL(window.location.href);
+        if (homepageUrl.searchParams.get("preview") !== "2") {
+          homepageUrl.searchParams.set("preview", "2");
+          window.history.replaceState(window.history.state, "", homepageUrl);
+        }
+      </script>
+title-block-banner: false
 page-layout: full
+toc: false
 ---
 
-# Welkom op mijn website
+::: {.home-wrap}
 
-Ik ben onderzoeker en ingenieur met ervaring in
-akoestiek, trillingen, numerieke modellering en
-wetenschappelijke softwareontwikkeling.
+::: {.hero}
 
-Mijn achtergrond omvat een PhD aan de TU Eindhoven
-en een PDEng aan de Universiteit Twente.
+::: {.person-panel}
 
-## Mijn onderzoeksgebieden
+<iframe class="acoustic-wave-background" src="../assets/acoustic-wave.html" title="Decoratieve animatie van een akoestische golf" aria-hidden="true" tabindex="-1" sandbox="allow-scripts"></iframe>
 
-- Akoestiek en trillingen
-- Numerieke modellering
-- Signaalverwerking
-- Systeemtechniek
-- Wetenschappelijke software
+::: {.profile-photo-frame}
+![](../assets/hamed-ganji-306c1953b349.jpg){.profile-photo fig-alt="Foto van Hamed F. Ganji"}
+:::
 
-[Mijn onderzoek](research.qmd)
+### Hamed F. Ganji
+
+<span class="credentials">PhD · EngD</span>
+
+<span class="person-subtitle">Akoestiek, golven en trillingen</span>
+
+[GitHub](https://github.com/HamedGanji){.button .button-outline} [E-mail](mailto:h.faghanpourganji@tue.nl){.button .button-outline} [Google Scholar](https://scholar.google.com/citations?user=QPmfwzwAAAAJ&hl=en){.button .button-outline}
+[LinkedIn](https://www.linkedin.com/in/hamed-f-ganji-684522166){.button .button-outline}
+
+:::
+
+::: {.hero-copy}
+
+# Mijn werk in onderzoek en engineering
+
+Mijn werk combineert fysisch gebaseerde modellering en systeemidentificatie om digitale tweelingen van akoestische en oscillerende systemen te ontwikkelen. Daarmee maak ik nauwkeurige voorspellingen en effectieve technische oplossingen mogelijk. Ik gebruik open-sourcesoftware en draag eraan bij om onderzoek en technische praktijk met elkaar te verbinden. Mijn werk bestrijkt uiteenlopende toepassingen, zoals beschreven bij [Projecten](projects.qmd). Daarbij pas ik principes uit [systeemtechniek en architectuur](cv.qmd) en [Agile-methodieken](cv.qmd) toe om multidisciplinaire teams te leiden en projecten te beheren.
+
+:::
+
+:::
+
+:::

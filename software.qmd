@@ -45,7 +45,7 @@ Topics include numerical modelling, signal processing, visualization, and reliab
 
 A European industry survey and interviews inform the requirements for onboard rail roughness monitoring.
 
-[Stakeholder research](projects.qmd#quieterrail-stakeholder-research)
+[Stakeholder research](ongoing.qmd)
 :::
 
 ::: {.feature-tile}
@@ -53,7 +53,7 @@ A European industry survey and interviews inform the requirements for onboard ra
 
 Technical guidance for measuring rail roughness acoustically from trains across European networks.
 
-[Monitoring guidance](projects.qmd#quieterrail-monitoring-guidance)
+[Monitoring guidance](ongoing.qmd)
 :::
 
 ::: {.feature-tile}
@@ -61,7 +61,7 @@ Technical guidance for measuring rail roughness acoustically from trains across 
 
 Open-source software to support implementation of onboard rail roughness monitoring.
 
-[Python toolbox](projects.qmd#quieterrail-python-toolbox)
+[Python toolbox](ongoing.qmd)
 :::
 
 :::

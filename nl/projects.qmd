@@ -1,0 +1,121 @@
+---
+title: "Projecten"
+description: "Projecten op het gebied van onderzoek, advies en engineering."
+include-in-header:
+  - text: |
+      <style>
+        #quarto-document-content figure figcaption { text-align: center; }
+      </style>
+---
+
+### Monitoring van spoorruwheid en ontwikkeling van digitale tweelingen – HSL-Zuid {.projects-section}
+
+**Doel:** Geluid van spoorwegverkeer en blootstelling aan omgevingsgeluid beperken met systematische monitoring van spoorruwheid, voorspellende akoestische modellering en onderbouwde onderhoudsstrategieën.
+
+**Aanpak:** Ik leid halfjaarlijkse meetcampagnes voor spoorruwheid met het door [M+P ontwikkelde ARRoW-systeem](https://mp.nl/sites/default/files/2021-06/ARRoW%20brochure%202018.pdf) op het Nederlandse hogesnelheidsnet voor Infraspeed B.V. Ik combineer metingen in het veld, systeemidentificatie en inverse modellering met digitale tweelingen om wiel-spoorinteracties en rolgeluid te simuleren.
+
+**Bijdrage:** Ik combineer meetgegevens en sensorgebaseerde modellering om akoestische prestaties te beoordelen, onderhoudsbehoeften vast te stellen en technische bevindingen te vertalen naar praktische aanbevelingen voor ingenieurs, assetmanagers en publieke organisaties. Ook draag ik bij aan een beter onderhoudbaar en schaalbaar softwareframework voor langdurige monitoring en beheer van spoorruwheid.
+
+![Schematische weergave van de noordelijke en zuidelijke delen van de HSL-Zuid.](../assets/projects/RollingNoise.jpg){fig-alt="Schematische weergave van de monitoring van spoorruwheid op de HSL-Zuid" width="30%"}
+
+[Lees meer over ARRoW](https://mp.nl/en/solution/rapidly-measure-noise-roughness-and-track-defects-arrow)
+
+### Landelijke strategie voor monitoring en beheer van spoorruwheid {.projects-section}
+
+**Doel:** ProRail ondersteunen bij het opstellen van een landelijke strategie voor monitoring en beheer van spoorruwheid, om spoorweggeluid te beperken, onderhoud te optimaliseren en langetermijnbeheer van infrastructuur te ondersteunen.
+
+**Aanpak:** Ik leidde een gezamenlijk project om een uitgebreid technisch kennisdocument op te stellen waarin beleid, assetmanagement, projectmanagement, akoestiek, milieu en eisen van belanghebbenden samenkomen. Wetenschappelijk bewijs, praktijkervaring, internationale best practices en de behoeften van belanghebbenden vormden de basis voor een systematische aanpak van spoorruwheidsbeheer.
+
+**Bijdrage:** Ik vertaalde wetenschappelijke en technische kennis naar praktische aanbevelingen voor monitoring van spoorruwheid, beoordeling van akoestische prestaties, onderhoudsplanning en akoestisch slijpen van spoorstaven. Zo is een technische kennisbasis ontstaan voor onderbouwde beleidsontwikkeling, besluitvorming en duurzaam beheer van spoorweginfrastructuur.
+
+[Lees meer bij ProRail](https://www.prorail.nl/nieuws/wat-zijn-die-vonken-langs-het-spoor)
+
+### Modellering van door spoorverkeer veroorzaakte trillingen in de bodem {.projects-section}
+
+**Doel:** De invloed beoordelen van door spoorverkeer veroorzaakte trillingen op geplande gebouwen, zodat aan trillingscriteria kan worden voldaan en constructieve ontwerpkeuzes goed kunnen worden onderbouwd.
+
+**Aanpak:** Ik ontwikkel locatiespecifieke eindige-elementenmodellen waarin geotechnische bodemprofielen en spoorweginfrastructuur worden gecombineerd. Hiervoor gebruik ik de open-source [STEM-Vibration-software](https://www.deltares.nl/en/software/stem-vibration/), ontwikkeld door Deltares binnen [het IBS-programma van ProRail](https://www.prorail.nl/programmas/innovatieagenda-bronaanpak-spoortrillingen). Metingen in het veld, inverse modellering en numerieke simulaties helpen om dynamische treinbelastingen te karakteriseren en de voortplanting van trillingen door de bodem te voorspellen.
+
+**Bijdrage:** Ik ontwikkel een voorspellende modelleringsmethode op basis van metingen om trillingsniveaus bij geplande gebouwfunderingen te beoordelen, te toetsen aan toepasselijke [trillingscriteria](https://wetten.overheid.nl/BWBR0031466/2014-03-27) en ontwerpkeuzes voor Slokker Group te ondersteunen.
+
+![Schematische weergave van de meetopstelling en numerieke modellering van door spoorverkeer veroorzaakte trillingen.](../assets/projects/RailInducedVibration.png){fig-alt="Schematische weergave van door spoorverkeer veroorzaakte trillingen in de bodem" width="40%"}
+
+[Lees meer bij M+P](https://mp.nl/verhaal/spoortrillingen-bepalen-voor-nieuwe-gebouwen)
+
+### Landelijke monitoring van spoorweggeluid en modellering van infrastructuur {.projects-section}
+
+**Doel:** Landelijke beoordeling van omgevingsgeluid, naleving van regelgeving en onderbouwd beheer van spoorweginfrastructuur ondersteunen met een nauwkeurig en actueel infrastructuurmodel.
+
+**Aanpak:** Ik ben verantwoordelijk voor activiteiten binnen werkpakket 1 van het jaarlijkse monitoringsprogramma voor spoorweggeluid van ProRail en het ministerie van Infrastructuur en Waterstaat (IenW). Met de interne ArcGIS Pro-plug-in [Virtual Acoustic Advisor (VAA)](https://mp.nl/verhaal/softwareontwikkeling-op-het-spoor-van-geluidregister-2) combineer ik het geografische infrastructuurmodel met verkeersgegevens op spoorvakniveau, wijzigingen aan de infrastructuur, nieuwbouwprojecten en geluidsmaatregelen, waaronder raildempers en geluidsschermen.
+
+**Bijdrage:** Ik draag bij aan de ontwikkeling en doorlopende verbetering van een landelijk geografisch model van de spoorweginfrastructuur. Dit model vormt een betrouwbare basis voor geluidskaarten, beoordeling volgens regelgeving en besluiten over infrastructuurbeheer.
+
+![Illustratie van het Nederlandse spoorwegnet en typische resultaten van de jaarlijkse geluidsmonitoring.](../assets/projects/VAA.png){fig-alt="Schematische weergave van het Nederlandse spoorwegnet en een typische uitkomst van geluidsmonitoring" width="40%"}
+
+[Lees meer bij ProRail](https://www.prorail.nl/nieuws/inzicht-in-geluid-langs-het-spoor-resultaten-2025-beschikbaar)
+
+### Branderontwikkeling bij thermo-akoestische instabiliteit {.projects-section}
+
+**Doel:** De thermo-akoestische stabiliteit en bedrijfszekerheid van verbrandingssystemen verbeteren door de gekoppelde interacties tussen stroming, warmte en geluid te begrijpen en te beheersen.
+
+**Aanpak:** Ik combineerde fysisch gebaseerde modellering, numerieke simulaties en laboratoriumexperimenten om branderconfiguraties met vlamgroepen en verschillende akoestische responsen te onderzoeken. Ik ontwikkelde en paste meerdere stabiliteitscriteria toe, waaronder het Direct Conservative Stability-criterium, stabiliteitsmarges en Monte Carlo-onzekerheidsanalyse. Daarnaast ontwikkelde ik inverse modellerings- en regularisatietechnieken om eigenschappen van akoestische systemen uit metingen met meerdere kanalen te reconstrueren.
+
+**Bijdrage:** Ik ontwikkelde nieuwe methoden voor de beoordeling van thermo-akoestische stabiliteit en de optimalisatie van branders, waaronder frequentieafhankelijke stabiliteitskaarten en kwantitatieve prestatie-indicatoren. De onderzoeksresultaten zijn vertaald naar industriële toepassingen en droegen bij aan een commercieel verkrijgbare brander die samen met Orkli is ontwikkeld. Ook heb ik onderzoeksresultaten en methoden gedeeld tijdens gespecialiseerde workshops.
+
+![Schematische weergave van een branderdek met twee groepen vlammen.](../assets/projects/burner.png){fig-alt="Twee groepen vlammen van verschillende grootte op één branderdek" width="40%"}
+
+[Lees het proefschrift](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
+
+[GitHub-repository](https://github.com/hamedganji/TASA)
+
+### Filters met vlak spectrum voor gehoorbescherming op maat {.projects-section}
+
+**Doel:** Een compacte passieve akoestische filter ontwikkelen voor op maat gemaakte, 3D-geprinte oordoppen, met een gelijkmatige demping over verschillende frequenties en behoud van de spectrale kenmerken van geluid.
+
+**Aanpak:** Ik paste systeemtechnische principes toe voor het vaststellen van eisen, beoordelen van concepten, numeriek modelleren, prototypen en experimenteel valideren. Met COMSOL Multiphysics ontwikkelde ik een uitgebreid akoestisch model van de filter, oordop, gehoorgang en het trommelvlies. Akoestisch schuim compenseerde resonantie die door de flexibele buis werd veroorzaakt.
+
+**Bijdrage:** Ik ontwikkelde en verfijnde meerdere prototypes door numerieke simulaties te combineren met experimentele metingen. De akoestische prestaties zijn gevalideerd met een meetsysteem van GN Otometrics en beoordeeld aan de hand van de vastgestelde functionele eisen.
+
+![Schematische weergave van het geluidspad door een gehoorbeschermingsfilter en de meetopstelling.](../assets/projects/hearing-protection.png){fig-alt="Geluid gaat via een akoestisch filter en de gehoorgang naar het trommelvlies" width="40%"}
+
+[Lees het PDEng-proefschrift](https://research.utwente.nl/en/publications/development-of-a-flat-spectrum-filter-for-3d-printed-custom-made-/)
+
+### Aero-vibroakoestiek en aero-elastische instabiliteiten {.projects-section}
+
+**Doel:** Gekoppelde interacties tussen geluid, stroming en constructies begrijpen in door stroming aangeslagen holtes, met aandacht voor aero-elastische stabiliteit, flutter, knik en geluidsoverdracht bij supersonische stroming.
+
+**Aanpak:** Ik ontwikkelde een gekoppeld niet-lineair constructie-akoestisch model op basis van de plaatentheorie van von Kármán en akoestische modale analyse. Voor tijdsdomeinsimulaties van gedrag vóór en na flutter is een stochastisch model van de turbulente grenslaag toegevoegd, afgeleid van experimentele NASA-gegevens.
+
+**Bijdrage:** Ik bracht in kaart hoe turbulente excitatie en externe akoestische verstoringen de paneelstabiliteit, limietcyclusoscillaties, geluidtransmissie en geluidsafstraling beïnvloeden. Daarnaast droeg ik bij aan de ontwikkeling en implementatie van Enhanced Piston Theory voor aero-elastische modellering bij laag-supersonische stroming.
+
+![Schematische weergave van een flexibel paneel boven een akoestische holte in supersonische stroming.](../assets/projects/plate-cavity.png){fig-alt="Supersonische stroming boven een flexibel paneel dat de bovenzijde van een akoestische holte vormt" width="40%"}
+
+[Lees het artikel](https://arc.aiaa.org/doi/abs/10.2514/1.C034309)
+
+[GitHub-repository](https://github.com/hamedganji/Plate-Cavity-AeroVibroAcoustics)
+
+### Modellering en stabiliteitsanalyse van rempiepen {.projects-section}
+
+**Doel:** De mechanismen achter door wrijving veroorzaakte instabiliteiten in remsystemen begrijpen en hun invloed op het vibro-akoestische gedrag bepalen.
+
+**Aanpak:** Ik ontwikkelde een gereduceerd-ordemodel van een schijfrem met de Stribeck-wrijvingswet. Dit combineerde parametrische studies, lineaire stabiliteitsanalyse en niet-lineaire tijdsdomeinsimulaties.
+
+**Resultaat en bijdrage:** Ik karakteriseerde de invloed van wrijving en systeemparameters op de dynamische stabiliteit en voorspelde de amplitude en frequentie van door wrijving veroorzaakte schijfoscillaties. Dit geeft inzicht in de mechanismen die rempiepen veroorzaken.
+
+![Schematische weergave van een remblok tegen een draaiende remschijf.](../assets/projects/brake-squeal.png){fig-alt="Een remblok raakt de rand van een draaiende remschijf" width="40%"}
+
+[Lees het artikel](https://aip.scitation.org/doi/10.1063/1.4979609)
+
+[GitHub-repository](https://github.com/hamedganji/brake-squeal)
+
+### Semi-analytische modellering van niet-lineaire golfvoortplanting {.projects-section}
+
+**Doel:** Omdat niet-lineaire golfvoortplantingsproblemen wiskundig uitdagend zijn, onderzocht ik efficiënte alternatieven voor conventionele numerieke methoden.
+
+**Aanpak:** Ik onderzocht de Reduced Differential Transformation Method (RDTM) en de tweedimensionale Differential Transformation Method (DTM) als semi-analytische technieken voor niet-lineaire partiële differentiaalvergelijkingen die relevant zijn voor de akoestiek.
+
+**Resultaat en bijdrage:** Ik toonde de nauwkeurigheid en snelle convergentie van RDTM aan en liet zien dat deze methode efficiënt kan zijn voor het modelleren van niet-lineaire golven.
+
+![Schematische weergave van een voortplantende golf in ondiep water.](../assets/projects/shallow-water.png){fig-alt="Een oppervlaktegolf beweegt naar rechts boven een vlakke bodem" width="40%"}
+
+[Lees het artikel](https://www.sciencedirect.com/science/article/pii/S1110016816300680)

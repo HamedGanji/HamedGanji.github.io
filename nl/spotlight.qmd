@@ -1,0 +1,39 @@
+---
+title: "Uitgelicht"
+description: "Prijzen en erkenningen."
+lang: nl
+page-layout: full
+toc: false
+---
+
+::: {.spotlight-grid}
+
+::: {.spotlight-card}
+
+<img src="../assets/spotlight/Kivi_award.jpg" alt="Presentatie van de Hoogendoorn Fluid Mechanics Award en certificaat met de naam van Hamed F. Ganji" class="spotlight-card-image" loading="lazy" decoding="async">
+
+::: {.spotlight-card-content}
+
+### Hoogendoorn Award (2025)
+
+Mijn proefschrift ontving de [KIVI Hoogendoorn Fluid Mechanics Award 2025](https://www.tudelft.nl/2026/jm-burgerscentrum/kivi-hoogendoorn-fluid-mechanics-award-2025), de prijs voor het beste proefschrift dat in het academisch jaar 2024–2025 is verdedigd. Ik ben dankbaar voor deze erkenning en voor de steun die ik onderweg heb gekregen.
+
+:::
+
+:::
+
+::: {.spotlight-card}
+
+<img src="../assets/spotlight/Farid_award.jpg" alt="Herdenkingsmedaille van de Farid Award" class="spotlight-card-image" loading="lazy" decoding="async">
+
+::: {.spotlight-card-content}
+
+### Farid Award (2022)
+
+Ik ontving de Farid Award uit mijn geboorteland. De prijs is ingesteld ter nagedachtenis aan dr. Farid Hosseinizadeh, universitair docent aan de Babol Noshirvani University of Technology, die veel te jong overleed. De prijs is bedoeld voor veelbelovende onderzoekers aan het begin van hun loopbaan.
+
+:::
+
+:::
+
+:::

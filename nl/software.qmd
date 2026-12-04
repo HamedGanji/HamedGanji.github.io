@@ -1,6 +1,6 @@
 ---
-title: "Software & Projects"
-description: "Scientific computing, reproducible workflows and engineering software"
+title: "Software en projecten"
+description: "Wetenschappelijke software, reproduceerbare werkprocessen en engineering."
 include-in-header:
   - text: |
       <script>
@@ -30,44 +30,44 @@ include-in-header:
       </script>
 ---
 
-I develop tools for modelling, data analysis and engineering applications.
+Ik ontwikkel hulpmiddelen voor modellering, data-analyse en technische toepassingen.
 
-## Scientific Python
+## Wetenschappelijke Python
 
-Topics include numerical modelling, signal processing, visualization, and reliable scientific software development.
+Mijn werk omvat numerieke modellering, signaalverwerking, visualisatie en de ontwikkeling van betrouwbare wetenschappelijke software.
 
-## Actieve projecten
+## Lopende projecten
 
 ::: {.feature-grid .active-project-grid}
 
 ::: {.feature-tile}
-### QuieterRail stakeholderonderzoek
+### QuieterRail: onderzoek onder belanghebbenden
 
-Een Europees industrieel onderzoek en interviews bepalen de eisen voor boordmetingen van spoorruwheid.
+Een Europese industrie-enquête en interviews brengen de eisen voor metingen van spoorruwheid aan boord van treinen in kaart.
 
-[Stakeholderonderzoek](../projects.qmd#quieterrail-stakeholder-research)
+[Onderzoek onder belanghebbenden](ongoing.qmd)
 :::
 
 ::: {.feature-tile}
-### Boordmeting van spoorruwheid
+### Spoorruwheid meten aan boord
 
-Technische richtlijnen voor akoestische meting van spoorruwheid vanuit treinen in Europese spoorwegnetten.
+Technische richtlijnen voor akoestische metingen van spoorruwheid vanuit treinen op Europese spoorwegnetten.
 
-[Meetgids](../projects.qmd#quieterrail-monitoring-guidance)
+[Richtlijnen voor monitoring](ongoing.qmd)
 :::
 
 ::: {.feature-tile}
 ### Python-toolbox voor spoorruwheid
 
-Open-source software voor de implementatie van boordmeting van spoorruwheid.
+Open-sourcesoftware ter ondersteuning van de invoering van spoorruwheidsmetingen aan boord van treinen.
 
-[Python-toolbox](../projects.qmd#quieterrail-python-toolbox)
+[Python-toolbox](ongoing.qmd)
 :::
 
 :::
 
-Visit [my GitHub profile](https://github.com/HamedGanji) to explore public code repositories when available.
+Bekijk openbare coderepositories via mijn [GitHub-profiel](https://github.com/HamedGanji).
 
 ::: {.callout-important}
-Do not publish employer-owned source code, client data, unpublished proprietary reports, or confidential datasets without authorization.
+Publiceer geen broncode van werkgevers, klantgegevens, niet-gepubliceerde vertrouwelijke rapporten of vertrouwelijke datasets zonder toestemming.
 :::

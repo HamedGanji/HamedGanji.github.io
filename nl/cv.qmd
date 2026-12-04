@@ -1,12 +1,14 @@
 ---
 title: "Curriculum Vitae"
-author: "Hamed F. Ganji"
+description: ""
+lang: nl
+toc: false
 format:
   html:
     toc: false
+    format-links: false
 ---
 
-[Download CV als PDF](/cv.pdf){.btn .btn-primary}
-[Download aangeleverde cv-pdf](/assets/hamedFGanji_CV.pdf){.btn .btn-outline-primary download="hamedFGanji_CV.pdf"}
-
-Ga naar de [Engelstalige cv-pagina](../cv.qmd).
+::: {.content-visible when-format="html"}
+[Download het cv als PDF.](/assets/hamedFGanji_CV.pdf){.btn .btn-primary target="_blank" rel="noopener"}
+:::
