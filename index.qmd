@@ -1,6 +1,6 @@
 ---
 title: ""
-description: "Research and engineering in acoustics,, wave and dynamic systems."
+description: "Research and engineering in acoustics, wave and dynamic systems."
 image: assets/hamed-ganji-social-306c1953b349.jpg
 open-graph:
   title: "Hamed F. Ganji"
