@@ -10,7 +10,7 @@ Ik ontwikkel hulpmiddelen voor modellering, data-analyse en technische toepassin
 ::: {.feature-tile}
 ### QuieterRail
 
-Open-sourcesoftware ondersteunt de monitoring van spoorruwheid aan boord van treinen.
+Dit open-sourcesoftware ondersteunt de monitoring van spoorruwheid aan boord van treinen.
 
 [GitHub-repository](https://github.com/HamedGanji)
 
