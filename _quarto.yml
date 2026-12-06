@@ -91,6 +91,26 @@ format:
             document.addEventListener("DOMContentLoaded", () => {
               if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+              document.querySelectorAll(".active-project-grid .feature-tile, .spotlight-card").forEach((card) => {
+                card.addEventListener("pointermove", (event) => {
+                  if (event.pointerType === "touch") return;
+                  const rect = card.getBoundingClientRect();
+                  const x = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
+                  const y = Math.max(0, Math.min(1, (event.clientY - rect.top) / rect.height));
+                  card.style.setProperty("--rx", `${(0.5 - y) * 10}deg`);
+                  card.style.setProperty("--ry", `${(x - 0.5) * 12}deg`);
+                  card.style.setProperty("--shine-x", `${x * 100}%`);
+                  card.style.setProperty("--shine-y", `${y * 100}%`);
+                });
+
+                card.addEventListener("pointerleave", () => {
+                  card.style.setProperty("--rx", "0deg");
+                  card.style.setProperty("--ry", "0deg");
+                  card.style.setProperty("--shine-x", "50%");
+                  card.style.setProperty("--shine-y", "50%");
+                });
+              });
+
               let canvas = document.querySelector(".monopole-wave-canvas");
               if (!canvas) {
                 canvas = document.createElement("canvas");

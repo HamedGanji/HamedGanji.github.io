@@ -67,8 +67,6 @@ include-in-header:
 
 [Read the PhD thesis](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
 
-[GitHub repository](https://github.com/hamedganji/TASA)
-
 ### Flat-spectrum filters for custom hearing protection {.projects-section}
 
 **Motivation:** Developing a compact passive acoustic filter for 3D-printed custom earplugs to achieve uniform attenuation across frequencies while preserving the spectral characteristics of sound.
@@ -89,11 +87,9 @@ include-in-header:
 
 **Contribution:** Characterised the influence of turbulent excitation and external acoustic disturbances on panel stability, limit-cycle oscillations, sound transmission loss and sound radiation. Besides that, contributed to the development and implementation of Enhanced Piston Theory for aeroelastic modelling under low-supersonic flow conditions.
 
-![Schematic of a flexible panel over an acoustic cavity in supersonic flow.](assets/projects/plate-cavity.png){fig-alt="Supersonic flow travels over a flexible panel forming the top of an acoustic cavity" width="40%"}
+![Schematic of a flexible panel over an acoustic cavity in supersonic flow.](assets/projects/plate-cavity.png){fig-alt="Supersonic flow travels over a flexible panel forming the top of an acoustic cavity" width="60%"}
 
 [Read more here](https://arc.aiaa.org/doi/abs/10.2514/1.C034309)
-
-[GitHub repository](https://github.com/hamedganji/Plate-Cavity-AeroVibroAcoustics)
 
 ### Modelling and Stability Analysis of Brake Squeal {.projects-section}
 
@@ -104,11 +100,9 @@ include-in-header:
 **Outcome & Contribution:** Characterised the influence of friction and system parameters on dynamic stability and predicted the amplitude and frequency of friction-induced disc oscillations, providing insights into the mechanisms governing brake squeal.
 
 
-![Schematic of a brake pad against a rotating disc.](assets/projects/brake-squeal.png){fig-alt="A brake pad contacts the edge of a rotating brake disc" width="40%"}
+![Schematic of a brake pad against a rotating disc.](assets/projects/brake-squeal.png){fig-alt="A brake pad contacts the edge of a rotating brake disc" width="50%"}
 
 [Read more here](https://aip.scitation.org/doi/10.1063/1.4979609)
-
-[GitHub repository](https://github.com/hamedganji/brake-squeal)
 
 ### Semi-Analytical Modelling of Nonlinear Wave Propagation {.projects-section}
 

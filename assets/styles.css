@@ -87,16 +87,17 @@ h2.projects-section,
 .feature-tile { background:var(--soft); border:1px solid var(--line); border-radius:.65rem; padding:1.2rem 1.25rem; }
 .feature-tile h3 { font-size:1.12rem; margin:.1rem 0 .65rem; }
 .feature-tile p { font-size:.93rem; line-height:1.65; }
-.active-project-grid {
+.active-project-grid,
+.spotlight-grid {
   perspective: 1200px;
   gap: 1.25rem;
 }
-.active-project-grid .feature-tile {
+.active-project-grid .feature-tile,
+.spotlight-card {
   --rx: 0deg;
   --ry: 0deg;
   position: relative;
   isolation: isolate;
-  min-height: 190px;
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--brand) 18%, var(--line));
   border-radius: .85rem;
@@ -111,6 +112,7 @@ h2.projects-section,
   transition: transform .18s ease-out, box-shadow .18s ease-out, border-color .18s ease-out;
   will-change: transform;
 }
+.active-project-grid .feature-tile { min-height: 190px; }
 .active-project-grid .feature-tile::before {
   content: "";
   position: absolute;
@@ -124,7 +126,8 @@ h2.projects-section,
   transform: translateZ(-12px);
   transition: transform .18s ease-out;
 }
-.active-project-grid .feature-tile::after {
+.active-project-grid .feature-tile::after,
+.spotlight-card::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -136,7 +139,9 @@ h2.projects-section,
   transition: opacity .18s ease-out;
 }
 .active-project-grid .feature-tile:hover,
-.active-project-grid .feature-tile:focus-within {
+.active-project-grid .feature-tile:focus-within,
+.spotlight-card:hover,
+.spotlight-card:focus-within {
   border-color: color-mix(in srgb, var(--brand) 38%, var(--line));
   box-shadow:
     0 24px 38px rgba(32, 38, 75, .16),
@@ -144,7 +149,9 @@ h2.projects-section,
     inset 0 1px 0 rgba(255, 255, 255, .65);
 }
 .active-project-grid .feature-tile:hover::after,
-.active-project-grid .feature-tile:focus-within::after { opacity: 1; }
+.active-project-grid .feature-tile:focus-within::after,
+.spotlight-card:hover::after,
+.spotlight-card:focus-within::after { opacity: 1; }
 .active-project-grid .feature-tile h3,
 .active-project-grid .feature-tile p,
 .active-project-grid .feature-tile a {
@@ -170,7 +177,8 @@ h2.projects-section,
 }
 .active-project-grid .feature-tile a::after { content: " \2192"; }
 .active-project-grid .feature-tile a:hover { text-decoration: underline; }
-.quarto-dark .active-project-grid .feature-tile {
+.quarto-dark .active-project-grid .feature-tile,
+.quarto-dark .spotlight-card {
   box-shadow:
     0 16px 30px rgba(0, 0, 0, .26),
     0 5px 10px rgba(0, 0, 0, .18),
@@ -179,7 +187,9 @@ h2.projects-section,
 @media (prefers-reduced-motion: reduce) {
   .active-project-grid .feature-tile,
   .active-project-grid .feature-tile::before,
-  .active-project-grid .feature-tile::after {
+  .active-project-grid .feature-tile::after,
+  .spotlight-card,
+  .spotlight-card::after {
     transition: none;
   }
 }
