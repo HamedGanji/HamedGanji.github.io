@@ -40,7 +40,7 @@ toc: false
 
 <span class="credentials">PhD · EngD</span>
 
-<span class="person-subtitle">Acoustics, Waves & Vibrations</span>
+<span class="person-subtitle">Acoustics & Waves physics</span>
 
 [GitHub](https://github.com/HamedGanji){.button .button-outline} [Email](mailto:h.faghanpourganji@tue.nl){.button .button-outline} [Google Scholar](https://scholar.google.com/citations?user=QPmfwzwAAAAJ&hl=en){.button .button-outline} 
 [Linkedin](https://www.linkedin.com/in/hamed-f-ganji-684522166){.button .button-outline}
