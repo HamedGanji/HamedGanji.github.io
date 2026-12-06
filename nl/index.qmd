@@ -1,6 +1,6 @@
 ---
 title: "Hamed F. Ganji"
-description: "Onderzoek en engineering in akoestiek, golven, trillingen en wetenschappelijke software."
+description: "Onderzoek en engineering in akoestiek, golven en dynamische systemen."
 image: ../assets/hamed-ganji-social-306c1953b349.jpg
 lang: nl
 open-graph:
