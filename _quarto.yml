@@ -9,8 +9,8 @@ project:
 
 website:
   title: "Hamed F. Ganji"
-  site-url: https://hamedganji.github.io
-  description: "Research, engineering, acoustics, vibration and scientific computing."
+  site-url: "https://hamedfganji.nl"
+  description: "Research and engineering in acoustics, wave and dynamic systems."
   image: assets/hamed-ganji-social-306c1953b349.jpg
   image-alt: "Portrait of Hamed F. Ganji"
   open-graph: true
