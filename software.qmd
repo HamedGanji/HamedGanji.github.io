@@ -10,7 +10,7 @@ I develop tools for modelling, data analysis and engineering applications.
 ::: {.feature-tile}
 ### QuieterRail
 
-Open-source software supports the onboard rail roughness monitoring.
+This Open-source software supports the onboard rail roughness monitoring.
 
 [GitHub repository](https://github.com/HamedGanji)
 
