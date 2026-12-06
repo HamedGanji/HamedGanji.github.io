@@ -8,18 +8,16 @@ include-in-header:
       </style>
 ---
 
-### QuieterRail: Europese samenwerking voor monitoring van spoorruwheid {.projects-section}
+### QuieterRail: Europese Horizon-onderzoekssamenwerking voor monitoring van spoorruwheid {.projects-section}
 
 **Doel:** Methodieken voor het meten van spoorruwheid aan boord van treinen verder ontwikkelen en harmoniseren op Europese spoorwegnetten, ter ondersteuning van effectief onderhoud en geluidsreductie.
 
 **Aanpak:** Samenwerken met de industrie, interviews houden met belanghebbenden en technische vraagstukken onderzoeken om operationele eisen, methodologische knelpunten en mogelijkheden voor harmonisatie vast te stellen.
 
-**Bijdrage:** Ik leid de ontwikkeling van geharmoniseerde technische richtlijnen en een open-source Python-toolbox voor metingen van spoorruwheid aan boord van treinen. Dit ondersteunt standaardisatie, reproduceerbaarheid, kennisoverdracht en bredere toepassing van meet- en analysemethoden op Europese spoorwegnetten. Ook coördineer ik internationale onderzoekspartners, technische activiteiten en projectresultaten.
+**Bijdrage:** Ontwikkeling van geharmoniseerde technische richtlijnen en een open-source Python-toolbox voor metingen van spoorruwheid aan boord van treinen. Dit ondersteunt standaardisatie, reproduceerbaarheid, kennisoverdracht en bredere toepassing van meet- en analysemethoden op Europese spoorwegnetten. Ook coördineer ik internationale onderzoekspartners, technische activiteiten en projectresultaten.
 
 ![De grafische gebruikersinterface van de QuieterRail-software.](../assets/projects/QR_GUI.jpg){fig-alt="Grafische gebruikersinterface van QuieterRail" width="50%"}
 
 [Lees meer over het project](https://cordis.europa.eu/project/id/101176865)
 
 [GitHub-repository](https://github.com/hamedganji/QuieterRail)
-
-**QuieterRail (lopend):** Ik draag bij aan werkpakket 3 van het [QuieterRail-project](https://cordis.europa.eu/project/id/101176865), een Horizon Europe-project binnen het programma Europe's Rail met zestien industriële en academische partners. Mijn werk richt zich op technische richtlijnen en open-sourcesoftware voor akoestische monitoring van spoorruwheid aan boord van treinen, ter ondersteuning van effectiever slijpen van spoorstaven.

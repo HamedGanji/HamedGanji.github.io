@@ -1,6 +1,6 @@
 ---
 title: "Projecten"
-description: "Projecten op het gebied van onderzoek, advies en engineering."
+description: "Projecten op het gebied van onderzoek, advies en langlopende werkzaamheden."
 include-in-header:
   - text: |
       <style>
@@ -16,7 +16,7 @@ include-in-header:
 
 **Bijdrage:** Ik combineer meetgegevens en sensorgebaseerde modellering om akoestische prestaties te beoordelen, onderhoudsbehoeften vast te stellen en technische bevindingen te vertalen naar praktische aanbevelingen voor ingenieurs, assetmanagers en publieke organisaties. Ook draag ik bij aan een beter onderhoudbaar en schaalbaar softwareframework voor langdurige monitoring en beheer van spoorruwheid.
 
-![Schematische weergave van de noordelijke en zuidelijke delen van de HSL-Zuid.](../assets/projects/RollingNoise.jpg){fig-alt="Schematische weergave van de monitoring van spoorruwheid op de HSL-Zuid" width="30%"}
+![Schematische weergave van de noordelijke en zuidelijke delen van de HSL-Zuid (zonder meetpunten en gegevens).](../assets/projects/RollingNoise.jpg){fig-alt="Schematische weergave van de monitoring van spoorruwheid op de HSL-Zuid" width="40%"}
 
 [Lees meer over ARRoW](https://mp.nl/en/solution/rapidly-measure-noise-roughness-and-track-defects-arrow)
 
@@ -38,7 +38,7 @@ include-in-header:
 
 **Bijdrage:** Ik ontwikkel een voorspellende modelleringsmethode op basis van metingen om trillingsniveaus bij geplande gebouwfunderingen te beoordelen, te toetsen aan toepasselijke [trillingscriteria](https://wetten.overheid.nl/BWBR0031466/2014-03-27) en ontwerpkeuzes voor Slokker Group te ondersteunen.
 
-![Schematische weergave van de meetopstelling en numerieke modellering van door spoorverkeer veroorzaakte trillingen.](../assets/projects/RailInducedVibration.png){fig-alt="Schematische weergave van door spoorverkeer veroorzaakte trillingen in de bodem" width="40%"}
+![Schematische weergave van de meetopstelling en numerieke modellering van door spoorverkeer veroorzaakte trillingen.](../assets/projects/RailInducedVibration.png){fig-alt="Schematische weergave van door spoorverkeer veroorzaakte trillingen in de bodem" width="50%"}
 
 [Lees meer bij M+P](https://mp.nl/verhaal/spoortrillingen-bepalen-voor-nieuwe-gebouwen)
 
@@ -62,11 +62,9 @@ include-in-header:
 
 **Bijdrage:** Ik ontwikkelde nieuwe methoden voor de beoordeling van thermo-akoestische stabiliteit en de optimalisatie van branders, waaronder frequentieafhankelijke stabiliteitskaarten en kwantitatieve prestatie-indicatoren. De onderzoeksresultaten zijn vertaald naar industriële toepassingen en droegen bij aan een commercieel verkrijgbare brander die samen met Orkli is ontwikkeld. Ook heb ik onderzoeksresultaten en methoden gedeeld tijdens gespecialiseerde workshops.
 
-![Schematische weergave van een branderdek met twee groepen vlammen.](../assets/projects/burner.png){fig-alt="Twee groepen vlammen van verschillende grootte op één branderdek" width="40%"}
+![Schematische weergave van een branderdek met twee groepen vlammen.](../assets/projects/burner.png){fig-alt="Twee groepen vlammen van verschillende grootte op één branderdek" width="50%"}
 
 [Lees het proefschrift](https://research.tue.nl/p/en/research-outputs/burner-development-strategies-in-the-context-of-thermoacoustic-in)
-
-[GitHub-repository](https://github.com/hamedganji/TASA)
 
 ### Filters met vlak spectrum voor gehoorbescherming op maat {.projects-section}
 
@@ -76,7 +74,7 @@ include-in-header:
 
 **Bijdrage:** Ik ontwikkelde en verfijnde meerdere prototypes door numerieke simulaties te combineren met experimentele metingen. De akoestische prestaties zijn gevalideerd met een meetsysteem van GN Otometrics en beoordeeld aan de hand van de vastgestelde functionele eisen.
 
-![Schematische weergave van het geluidspad door een gehoorbeschermingsfilter en de meetopstelling.](../assets/projects/hearing-protection.png){fig-alt="Geluid gaat via een akoestisch filter en de gehoorgang naar het trommelvlies" width="40%"}
+![Schematische weergave van het geluidspad door een gehoorbeschermingsfilter en de meetopstelling.](../assets/projects/hearing-protection.png){fig-alt="Geluid gaat via een akoestisch filter en de gehoorgang naar het trommelvlies" width="50%"}
 
 [Lees het PDEng-proefschrift](https://research.utwente.nl/en/publications/development-of-a-flat-spectrum-filter-for-3d-printed-custom-made-/)
 
@@ -88,11 +86,9 @@ include-in-header:
 
 **Bijdrage:** Ik bracht in kaart hoe turbulente excitatie en externe akoestische verstoringen de paneelstabiliteit, limietcyclusoscillaties, geluidtransmissie en geluidsafstraling beïnvloeden. Daarnaast droeg ik bij aan de ontwikkeling en implementatie van Enhanced Piston Theory voor aero-elastische modellering bij laag-supersonische stroming.
 
-![Schematische weergave van een flexibel paneel boven een akoestische holte in supersonische stroming.](../assets/projects/plate-cavity.png){fig-alt="Supersonische stroming boven een flexibel paneel dat de bovenzijde van een akoestische holte vormt" width="40%"}
+![Schematische weergave van een flexibel paneel boven een akoestische holte in supersonische stroming.](../assets/projects/plate-cavity.png){fig-alt="Supersonische stroming boven een flexibel paneel dat de bovenzijde van een akoestische holte vormt" width="50%"}
 
 [Lees het artikel](https://arc.aiaa.org/doi/abs/10.2514/1.C034309)
-
-[GitHub-repository](https://github.com/hamedganji/Plate-Cavity-AeroVibroAcoustics)
 
 ### Modellering en stabiliteitsanalyse van rempiepen {.projects-section}
 
@@ -102,11 +98,9 @@ include-in-header:
 
 **Resultaat en bijdrage:** Ik karakteriseerde de invloed van wrijving en systeemparameters op de dynamische stabiliteit en voorspelde de amplitude en frequentie van door wrijving veroorzaakte schijfoscillaties. Dit geeft inzicht in de mechanismen die rempiepen veroorzaken.
 
-![Schematische weergave van een remblok tegen een draaiende remschijf.](../assets/projects/brake-squeal.png){fig-alt="Een remblok raakt de rand van een draaiende remschijf" width="40%"}
+![Schematische weergave van een remblok tegen een draaiende remschijf.](../assets/projects/brake-squeal.png){fig-alt="Een remblok raakt de rand van een draaiende remschijf" width="50%"}
 
 [Lees het artikel](https://aip.scitation.org/doi/10.1063/1.4979609)
-
-[GitHub-repository](https://github.com/hamedganji/brake-squeal)
 
 ### Semi-analytische modellering van niet-lineaire golfvoortplanting {.projects-section}
 

@@ -8,18 +8,16 @@ include-in-header:
       </style>
 ---
 
-### QuieterRail – European Research Collaboration on Rail Roughness Monitoring {.projects-section}
+### QuieterRail – European Horizon Research Collaboration on Rail Roughness Monitoring {.projects-section}
 
 **Motivation:** Advancing and harmonising on-board rail roughness monitoring methodologies across European railway networks to support effective maintenance strategies and railway noise reduction.
 
 **Approach:** Combine industry engagement, stakeholder interviews and technical investigations to identify operational requirements, methodological challenges and opportunities for harmonisation.
 
-**Contribution:** Lead the development of harmonised technical guidance and an open-source Python toolbox for on-board rail roughness monitoring, supporting standardisation, reproducibility, knowledge transfer and the wider adoption of measurement and analysis methodologies across European railway networks. Coordinating international research partners, technical activities and project deliverables.
+**Contribution:** Development of harmonised technical guidance and an open-source Python toolbox for on-board rail roughness monitoring, supporting standardisation, reproducibility, knowledge transfer and the wider adoption of measurement and analysis methodologies across European railway networks. Coordinating international research partners, technical activities and project deliverables.
 
 ![A viewof the graphical user interface of the QuieterRail software.](assets/projects/QR_GUI.jpg){fig-alt="Schematic of the QuieterRail GUI" width="50%"}
 
 [Read more here](https://cordis.europa.eu/project/id/101176865)
 
 [GitHub repository](https://github.com/hamedganji/QuieterRail)
-
-**QuieterRail (ongoing):** I contribute to Work Package 3 of the [QuieterRail project](https://cordis.europa.eu/project/id/101176865), a Horizon Europe project under the Europe's Rail programme, a collaboration of sixteen industrial and academic partners. My work focuses on developing technical guidelines and open-source software for onboard acoustic monitoring of rail roughness, supporting more effective rail grinding.

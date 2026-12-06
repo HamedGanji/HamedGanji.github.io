@@ -5,42 +5,15 @@ description: "Wetenschappelijke software, reproduceerbare werkprocessen en engin
 
 Ik ontwikkel hulpmiddelen voor modellering, data-analyse en technische toepassingen.
 
-## Wetenschappelijke Python
-
-Mijn werk omvat numerieke modellering, signaalverwerking, visualisatie en de ontwikkeling van betrouwbare wetenschappelijke software.
-
-## Lopende projecten
-
 ::: {.feature-grid .active-project-grid}
 
 ::: {.feature-tile}
-### QuieterRail: onderzoek onder belanghebbenden
+### QuieterRail
 
-Een Europese industrie-enquête en interviews brengen de eisen voor metingen van spoorruwheid aan boord van treinen in kaart.
+Open-sourcesoftware ondersteunt de monitoring van spoorruwheid aan boord van treinen.
 
-[Onderzoek onder belanghebbenden](ongoing.qmd)
-:::
-
-::: {.feature-tile}
-### Spoorruwheid meten aan boord
-
-Technische richtlijnen voor akoestische metingen van spoorruwheid vanuit treinen op Europese spoorwegnetten.
-
-[Richtlijnen voor monitoring](ongoing.qmd)
-:::
-
-::: {.feature-tile}
-### Python-toolbox voor spoorruwheid
-
-Open-sourcesoftware ter ondersteuning van de invoering van spoorruwheidsmetingen aan boord van treinen.
-
-[Python-toolbox](ongoing.qmd)
-:::
+[GitHub-repository](https://github.com/HamedGanji)
 
 :::
 
-Bekijk openbare coderepositories via mijn [GitHub-profiel](https://github.com/HamedGanji).
-
-::: {.callout-important}
-Publiceer geen broncode van werkgevers, klantgegevens, niet-gepubliceerde vertrouwelijke rapporten of vertrouwelijke datasets zonder toestemming.
 :::

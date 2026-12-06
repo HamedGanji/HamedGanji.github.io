@@ -24,7 +24,7 @@ Mijn proefschrift ontving de [KIVI Hoogendoorn Fluid Mechanics Award 2025](https
 
 ::: {.spotlight-card}
 
-<img src="../assets/spotlight/Farid_award.jpg" alt="Herdenkingsmedaille van de Farid Award" class="spotlight-card-image" loading="lazy" decoding="async">
+<img src="../assets/spotlight/Farid_award.jpg" alt="Herdenkingsmedaille en certificaat van de Farid Award" class="spotlight-card-image" loading="lazy" decoding="async">
 
 ::: {.spotlight-card-content}
 

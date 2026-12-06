@@ -5,42 +5,15 @@ description: "Scientific computing, reproducible workflows and engineering softw
 
 I develop tools for modelling, data analysis and engineering applications.
 
-## Scientific Python
-
-Topics include numerical modelling, signal processing, visualization, and reliable scientific software development.
-
-## Active projects
-
 ::: {.feature-grid .active-project-grid}
 
 ::: {.feature-tile}
-### QuieterRail stakeholder research
+### QuieterRail
 
-A European industry survey and interviews inform the requirements for onboard rail roughness monitoring.
+Open-source software supports the onboard rail roughness monitoring.
 
-[Stakeholder research](ongoing.qmd)
-:::
-
-::: {.feature-tile}
-### Onboard rail roughness monitoring
-
-Technical guidance for measuring rail roughness acoustically from trains across European networks.
-
-[Monitoring guidance](ongoing.qmd)
-:::
-
-::: {.feature-tile}
-### Rail roughness Python toolbox
-
-Open-source software to support implementation of onboard rail roughness monitoring.
-
-[Python toolbox](ongoing.qmd)
-:::
+[GitHub repository](https://github.com/HamedGanji)
 
 :::
 
-Visit [my GitHub profile](https://github.com/HamedGanji) to explore public code repositories when available.
-
-::: {.callout-important}
-Do not publish employer-owned source code, client data, unpublished proprietary reports, or confidential datasets without authorization.
 :::
