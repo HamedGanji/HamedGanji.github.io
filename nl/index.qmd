@@ -18,8 +18,8 @@ include-in-header:
       </style>
       <script>
         const homepageUrl = new URL(window.location.href);
-        if (homepageUrl.searchParams.get("preview") !== "2") {
-          homepageUrl.searchParams.set("preview", "2");
+        if (homepageUrl.searchParams.get("preview") !== "4") {
+          homepageUrl.searchParams.set("preview", "4");
           window.history.replaceState(window.history.state, "", homepageUrl);
         }
       </script>
