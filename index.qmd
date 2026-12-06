@@ -52,8 +52,6 @@ toc: false
 
 # My Work in Research and Engineering
 
-{{< meta description >}}
-
 My work combines physics-based modelling and system identification to develop digital twins of acoustic and oscillatory systems, enabling accurate predictions and effective engineering solutions. I use and contribute to open-source software to bridge research and engineering practice. My work spans a range of applications, as described in my [projects](projects.qmd). I apply [systems engineering & architecture](cv.qmd) principles and [Agile methodologies](cv.qmd) to lead multidisciplinary teams and manage projects.
 :::
 
